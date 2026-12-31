@@ -4,6 +4,6 @@
   "description": "MythicCraft engineering with focused lookups, Paper and Fabric integration, and Project Cardinal 26.4.",
   "author": { "name": "Enivzoy (original SubPar manual)" },
   "homepage": "https://github.com/Enivzoy/subpar",
-  "repository": "https://github.com/pecta675-ctrl/subpar",
+  "repository": "https://github.com/Enivzoy/subpar",
   "keywords": ["minecraft","mythicmobs","mythiccrucible","mythicdungeons","paper","fabric","neuron","cardinal","sao"]
 }
