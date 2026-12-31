@@ -1,7 +1,7 @@
 {
   "name": "subpar-cardinal",
   "description": "Minecraft gameplay engineering and Neuron integration for Claude Code.",
-  "owner": {"name":"pecta675-ctrl"},
+  "owner": {"name":"Enivzoy"},
   "plugins": [
     {"name":"subpar","source":"./plugin","description":"MythicCraft engineering and Project Cardinal integration."}
   ]
