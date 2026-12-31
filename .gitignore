@@ -1,0 +1,8 @@
+**/__pycache__/
+**/.gradle/
+**/.kotlin/
+**/build/
+dist/
+*.plugin
+!packages/subpar-v0.4.0.plugin
+*.jar

@@ -1,0 +1,13 @@
+name: SubparLink
+version: '0.4.0'
+api-version: '26.4'
+main: dev.subpar.SubparLink
+depend: [CardinalBridge]
+commands:
+  subparlink:
+    description: Offer a server-defined choice on a dedicated Neuron stage
+    usage: /subparlink <online-player> <prompt-key>
+    permission: subparlink.offer
+permissions:
+  subparlink.offer:
+    default: op

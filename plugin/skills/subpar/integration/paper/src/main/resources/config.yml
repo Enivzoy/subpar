@@ -1,0 +1,9 @@
+# Enable only when this plugin owns the bridge's single action callback and the player's whole stage.
+exclusive-stage: false
+prompts:
+  expedition:
+    title: Expedition desk
+    question: Ready to explore the labyrinth?
+    choices:
+      ready: Join the scouting party
+      later: Stay in town

@@ -1,0 +1,2599 @@
+[
+  {
+    "number": 1,
+    "diameterKm": 10,
+    "recommendedLevel": 2,
+    "name": "Emerald Meadowlands",
+    "biome": "Temperate Plains & Great Citadel",
+    "source": "canon",
+    "mapStyle": "citadel",
+    "biomeColor": "#5c8c58",
+    "accentColor": "#d4a853",
+    "mainTown": "Town of Beginnings",
+    "safeZones": [
+      "Town of Beginnings",
+      "Tolbana",
+      "Horunka",
+      "Medai"
+    ],
+    "landmarks": [
+      "Black Iron Palace",
+      "Monument of Life",
+      "Frenzy Boar Fields",
+      "Eastern Forest"
+    ],
+    "dungeonName": "First Floor Labyrinth Tower",
+    "bossName": "Illfang the Kobold Lord",
+    "bossTitle": "Ruin Kobold Sovereign",
+    "lore": "The widest tier of Aincrad at 10 km diameter. Home to the Black Iron Palace where players gathered at launch and the Monument of Life tracks every player in the death game."
+  },
+  {
+    "number": 2,
+    "diameterKm": 9.87,
+    "recommendedLevel": 3,
+    "name": "Urbus Grazing Plains",
+    "biome": "Golden Steppes & Limestone Crags",
+    "source": "canon",
+    "mapStyle": "meadow",
+    "biomeColor": "#8d9b52",
+    "accentColor": "#c9a66b",
+    "mainTown": "Urbus",
+    "safeZones": [
+      "Urbus",
+      "Taran",
+      "Maron"
+    ],
+    "landmarks": [
+      "Cow Plains",
+      "Giant Mesa",
+      "Redrock Outcrop",
+      "Bulls-Eye Pasture"
+    ],
+    "dungeonName": "Second Floor Labyrinth Tower",
+    "bossName": "Asterios the Taurus King",
+    "bossTitle": "Lord of the Twin Hammers",
+    "lore": "Rolling golden pastures dotted with stepped plateaus and wild Windwasps. Famous for the Martial Arts extra skill questline and dual-stage Minotaur guardians."
+  },
+  {
+    "number": 3,
+    "diameterKm": 9.75,
+    "recommendedLevel": 4,
+    "name": "Emerald Forest of Elfhame",
+    "biome": "Ancient Woodland & Twin-Faction Citadel",
+    "source": "canon",
+    "mapStyle": "forest",
+    "biomeColor": "#356b4d",
+    "accentColor": "#76b583",
+    "mainTown": "Zumfut",
+    "safeZones": [
+      "Zumfut",
+      "Yofel",
+      "Elven Outpost"
+    ],
+    "landmarks": [
+      "Ancient Great Tree",
+      "Fallen Elf Stronghold",
+      "Forest Elf Camp",
+      "Glimmer Clearing"
+    ],
+    "dungeonName": "Third Floor Labyrinth Tower",
+    "bossName": "Nerius the Evil Treant",
+    "bossTitle": "Warden of Rot",
+    "lore": "A vast vertical canopy where the Elf War Campaign begins between Forest Elves and Dark Elves. Bridges twist across massive boughs high above a misty floor."
+  },
+  {
+    "number": 4,
+    "diameterKm": 9.64,
+    "recommendedLevel": 5,
+    "name": "Sunken Waterway of Rovia",
+    "biome": "Venetian Canals & River Valley",
+    "source": "canon",
+    "mapStyle": "lake",
+    "biomeColor": "#3e7c94",
+    "accentColor": "#73b9d1",
+    "mainTown": "Rovia",
+    "safeZones": [
+      "Rovia",
+      "Yofel Harbor",
+      "Canal Village"
+    ],
+    "landmarks": [
+      "Grand Canal Plaza",
+      "Tilnel Gondola Dock",
+      "Damaged Lock Gate",
+      "Gorge Waterfall"
+    ],
+    "dungeonName": "Fourth Floor Labyrinth Tower",
+    "bossName": "Wythege the Hippocampus",
+    "bossTitle": "Tidecaller of the Vault",
+    "lore": "Cut by glistening aqueducts and sunken canyons where gondolas replace roads. Players unlock aquatic mounts and craft river-worthy skiffs here."
+  },
+  {
+    "number": 5,
+    "diameterKm": 9.53,
+    "recommendedLevel": 6,
+    "name": "Catacombs of Karluin",
+    "biome": "Obsidian Ruins & Subterranean Relics",
+    "source": "canon",
+    "mapStyle": "labyrinth",
+    "biomeColor": "#4c5263",
+    "accentColor": "#a68b67",
+    "mainTown": "Karluin",
+    "safeZones": [
+      "Karluin",
+      "Relic Rest",
+      "Lantern Crossing"
+    ],
+    "landmarks": [
+      "Twin Relic Vaults",
+      "Sunken Amphitheater",
+      "Ashstone Cloister",
+      "Candlelit Alley"
+    ],
+    "dungeonName": "Fifth Floor Relic Catacombs",
+    "bossName": "Fuscus the Vacant Colossus",
+    "bossTitle": "Golem of Hollow Bronze",
+    "lore": "Twilight stone districts carved inside colossal ruined arches. Thick fog rolls between obelisks hiding trap-laced relic chambers and treasure-seeking NPCs."
+  },
+  {
+    "number": 6,
+    "diameterKm": 9.42,
+    "recommendedLevel": 7,
+    "name": "Stachion Puzzle Citadel",
+    "biome": "Marble Courtyards & Logic Sanctums",
+    "source": "canon",
+    "mapStyle": "cathedral",
+    "biomeColor": "#7d828c",
+    "accentColor": "#e0c687",
+    "mainTown": "Stachion",
+    "safeZones": [
+      "Stachion",
+      "Gale Terrace",
+      "East Cloister"
+    ],
+    "landmarks": [
+      "Hall of Mirrors",
+      "Riddle Plaza",
+      "Clockwork Observatory",
+      "Marble Causeway"
+    ],
+    "dungeonName": "Sixth Floor Labyrinth Tower",
+    "bossName": "Bule the Tempest Sphinx",
+    "bossTitle": "Arbiter of Three Gates",
+    "lore": "Geometric ivory plazas interspersed with shifting stone mazes and puzzle-locked sanctuaries crafted to test deduction over raw DPS."
+  },
+  {
+    "number": 7,
+    "diameterKm": 9.31,
+    "recommendedLevel": 8,
+    "name": "Grand Casino of Grissom",
+    "biome": "Gilded Promenades & Autumn Gardens",
+    "source": "canon",
+    "mapStyle": "citadel",
+    "biomeColor": "#9e6b4f",
+    "accentColor": "#f0b865",
+    "mainTown": "Rilul",
+    "safeZones": [
+      "Rilul",
+      "Gamblers Row",
+      "Gilded Square"
+    ],
+    "landmarks": [
+      "Grand Arena",
+      "Monster Derby Track",
+      "Saffron Gardens",
+      "Vaulted Mint"
+    ],
+    "dungeonName": "Seventh Floor Labyrinth Tower",
+    "bossName": "Maldor the Brass Matador",
+    "bossTitle": "Champion of the Pit",
+    "lore": "Known for extravagant coliseums, monster-duel betting halls, and copper-roofed estates bathed in eternal golden afternoon light."
+  },
+  {
+    "number": 8,
+    "diameterKm": 9.21,
+    "recommendedLevel": 9,
+    "name": "Misty Moors of Kelt",
+    "biome": "Highland Bogs & Heather Hills",
+    "source": "canon",
+    "mapStyle": "meadow",
+    "biomeColor": "#4e695c",
+    "accentColor": "#9bb3a5",
+    "mainTown": "Malt",
+    "safeZones": [
+      "Malt",
+      "Fen Watch",
+      "Briar Hamlet"
+    ],
+    "landmarks": [
+      "Cairn Circle",
+      "Mist Lake",
+      "Broken Aqueduct",
+      "Whispering Bog"
+    ],
+    "dungeonName": "Eighth Floor Labyrinth Tower",
+    "bossName": "Vorgath the Mire Wyrm",
+    "bossTitle": "Coiled Sovereign of Silt",
+    "lore": "Cool windswept peatlands where glowing lantern markers guide travelers between stone cairns and ancient flooded burrows."
+  },
+  {
+    "number": 9,
+    "diameterKm": 9.11,
+    "recommendedLevel": 10,
+    "name": "Deepwood & Dark Sanctuary",
+    "biome": "Bioluminescent Grove & Ruined Keep",
+    "source": "canon",
+    "mapStyle": "forest",
+    "biomeColor": "#274d45",
+    "accentColor": "#66d1b6",
+    "mainTown": "Yol",
+    "safeZones": [
+      "Yol",
+      "Sapphire Glade",
+      "Moss Hamlet"
+    ],
+    "landmarks": [
+      "Dark Elf Citadel",
+      "Starlight Canopy",
+      "Twin Shrines",
+      "Root Bridge"
+    ],
+    "dungeonName": "Ninth Floor Labyrinth Tower",
+    "bossName": "The Fallen Dryad Queen",
+    "bossTitle": "Heart of the Black Bough",
+    "lore": "The climax of the early Elf War arc. Towering violet-bark trees glow softly beneath suspended wooden walkways and subterranean root halls."
+  },
+  {
+    "number": 10,
+    "diameterKm": 9,
+    "recommendedLevel": 11,
+    "name": "Bamboo Vale of Kurokaze",
+    "biome": "Japanese Highlands & Vermilion Torii",
+    "source": "canon",
+    "mapStyle": "mountain",
+    "biomeColor": "#567a4e",
+    "accentColor": "#d9534f",
+    "mainTown": "Karuizawa",
+    "safeZones": [
+      "Karuizawa",
+      "Maple Inn",
+      "Torii Gate"
+    ],
+    "landmarks": [
+      "Crimson Torii Path",
+      "Samurai Courtyard",
+      "Hot Spring Gorge",
+      "Moonlight Bridge"
+    ],
+    "dungeonName": "Tenth Floor Samurai Castle",
+    "bossName": "Kagachi the Samurai Lord",
+    "bossTitle": "Blade of the First Ten",
+    "lore": "A major milestone floor where Katana skills and curved eastern forging become accessible. Steep misty cliffs hide paper-lantern villages."
+  },
+  {
+    "number": 11,
+    "diameterKm": 8.9,
+    "recommendedLevel": 12,
+    "name": "Taft Industrial Quarter",
+    "biome": "Clockwork Terraces & Iron Foundries",
+    "source": "canon",
+    "mapStyle": "citadel",
+    "biomeColor": "#696259",
+    "accentColor": "#d18e4b",
+    "mainTown": "Taft",
+    "safeZones": [
+      "Taft",
+      "Foundry Dock",
+      "Smelters Rest"
+    ],
+    "landmarks": [
+      "Grand Forge",
+      "Steamworks Viaduct",
+      "Cinder Mine",
+      "Guild Bazaar"
+    ],
+    "dungeonName": "Eleventh Floor Foundry Tower",
+    "bossName": "Cinderjaw the Furnace Giant",
+    "bossTitle": "Master of Bellows",
+    "lore": "Known for its master smiths and endless smelting chimneys. Frontline parties often return here to temper steel and appraise high-tier ores."
+  },
+  {
+    "number": 12,
+    "name": "Starspire Gardens",
+    "biome": "Alabaster Cloisters & Sky Bridges",
+    "source": "alicization",
+    "mapStyle": "sky",
+    "biomeColor": "#5c7c9e",
+    "accentColor": "#f2dba0",
+    "diameterKm": 8.8,
+    "recommendedLevel": 13,
+    "mainTown": "Mirestead",
+    "safeZones": [
+      "Mirestead",
+      "Vale Watch"
+    ],
+    "landmarks": [
+      "Mire Central Square",
+      "Starspire Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 12 Labyrinth Tower",
+    "bossName": "Aether Paladin VI",
+    "bossTitle": "Sentinel of the Upper Wind",
+    "lore": "A serene elevated courtyard inspired by the upper reaches of the Axiom Cathedral, ringed by bright cloud banks. Synthesized by the Cardinal Archive to fill unrecorded tier 12 of Aincrad."
+  },
+  {
+    "number": 13,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 8.7,
+    "recommendedLevel": 14,
+    "mainTown": "Rimestead",
+    "safeZones": [
+      "Rimestead",
+      "Caelum Watch"
+    ],
+    "landmarks": [
+      "Rime Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 13 Labyrinth Tower",
+    "bossName": "Crag Goliath VII",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 13 of Aincrad."
+  },
+  {
+    "number": 14,
+    "diameterKm": 8.6,
+    "recommendedLevel": 15,
+    "name": "Saffron Highlands",
+    "biome": "Terraced Steppe & Windmill Ridges",
+    "source": "alicization",
+    "mapStyle": "meadow",
+    "biomeColor": "#9ba353",
+    "accentColor": "#e0c068",
+    "mainTown": "Rulid-Reach",
+    "safeZones": [
+      "Rulid-Reach",
+      "Millstream",
+      "Cedar Edge"
+    ],
+    "landmarks": [
+      "Gigas Great Cedar",
+      "North Border Ridge",
+      "Saffron Mills",
+      "Windgate Trail"
+    ],
+    "dungeonName": "Hollow Cedar Sanctum",
+    "bossName": "Barklord Ebonwood",
+    "bossTitle": "Colossus of Thousand Rings",
+    "lore": "Inspired by the tranquil northern frontier of the Human Empire in Alicization. At the center stands an impossibly vast dark-barked cedar that resists ordinary blades."
+  },
+  {
+    "number": 15,
+    "name": "Duskwood Labyrinth",
+    "biome": "Gnarled Slate Ruins & Lantern Paths",
+    "source": "original",
+    "mapStyle": "labyrinth",
+    "biomeColor": "#494e61",
+    "accentColor": "#c9a66b",
+    "diameterKm": 8.5,
+    "recommendedLevel": 16,
+    "mainTown": "Duskstead",
+    "safeZones": [
+      "Duskstead",
+      "Mire Watch"
+    ],
+    "landmarks": [
+      "Dusk Central Square",
+      "Duskwood Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 15 Labyrinth Tower",
+    "bossName": "Gloomstalker II",
+    "bossTitle": "Keeper of the Locked Vault",
+    "lore": "Interlocking ruined walls and sunken flagstones guide adventurers beneath drifting evening haze. Synthesized by the Cardinal Archive to fill unrecorded tier 15 of Aincrad."
+  },
+  {
+    "number": 16,
+    "name": "Hoarfrost Reach",
+    "biome": "Frosted Tundra & Ice Spires",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#688ea8",
+    "accentColor": "#cceeff",
+    "diameterKm": 8.41,
+    "recommendedLevel": 17,
+    "mainTown": "Isenstead",
+    "safeZones": [
+      "Isenstead",
+      "Rime Watch"
+    ],
+    "landmarks": [
+      "Isen Central Square",
+      "Hoarfrost Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 16 Labyrinth Tower",
+    "bossName": "Frostbite Knight III",
+    "bossTitle": "Champion of Rime",
+    "lore": "Crisp snowfields dotted with translucent blue ice pillars, reminiscent of the northern wastes of the Underworld. Synthesized by the Cardinal Archive to fill unrecorded tier 16 of Aincrad."
+  },
+  {
+    "number": 17,
+    "name": "Azure Archipelago",
+    "biome": "Shallow Turquoise Lagoons & Causeways",
+    "source": "original",
+    "mapStyle": "lake",
+    "biomeColor": "#3c7a94",
+    "accentColor": "#8cd3e8",
+    "diameterKm": 8.31,
+    "recommendedLevel": 18,
+    "mainTown": "Noristead",
+    "safeZones": [
+      "Noristead",
+      "Wren Watch"
+    ],
+    "landmarks": [
+      "Nori Central Square",
+      "Azure Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 17 Labyrinth Tower",
+    "bossName": "Coral Behemoth IV",
+    "bossTitle": "Terror of the Shallows",
+    "lore": "Interlocking sandbars and sunlit stone arches link island villages above clear sandy reefs. Synthesized by the Cardinal Archive to fill unrecorded tier 17 of Aincrad."
+  },
+  {
+    "number": 18,
+    "name": "Crimson Gorge",
+    "biome": "Autumn Ridge & Dark Basalt Bridges",
+    "source": "alicization",
+    "mapStyle": "dark_territory",
+    "biomeColor": "#593b42",
+    "accentColor": "#d9786c",
+    "diameterKm": 8.21,
+    "recommendedLevel": 19,
+    "mainTown": "Solacestead",
+    "safeZones": [
+      "Solacestead",
+      "Dusk Watch"
+    ],
+    "landmarks": [
+      "Solace Central Square",
+      "Crimson Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 18 Labyrinth Tower",
+    "bossName": "Dark Knight V",
+    "bossTitle": "Vanguard of the Rift",
+    "lore": "Dramatic cliffside bridges span deep twilight fissures echoing the rugged frontiers of the Dark Territory. Synthesized by the Cardinal Archive to fill unrecorded tier 18 of Aincrad."
+  },
+  {
+    "number": 19,
+    "diameterKm": 8.11,
+    "recommendedLevel": 20,
+    "name": "Hill of Crosses",
+    "biome": "Autumn Ridge & Forgotten Battlefield",
+    "source": "canon",
+    "mapStyle": "mountain",
+    "biomeColor": "#785a4b",
+    "accentColor": "#c78c6d",
+    "mainTown": "Crosshaven",
+    "safeZones": [
+      "Crosshaven",
+      "Ashwood Camp"
+    ],
+    "landmarks": [
+      "Hill of Crosses",
+      "Monument Clearing",
+      "Withered Orchard",
+      "Western Cliff"
+    ],
+    "dungeonName": "Nineteenth Floor Mausoleum",
+    "bossName": "Wraithguard Paladin",
+    "bossTitle": "Remembered Sentinel",
+    "lore": "A somber hillside swept by drifting amber leaves and hundreds of weathered iron swords planted into turf."
+  },
+  {
+    "number": 20,
+    "name": "Amber Canyons",
+    "biome": "Layered Sandstone Arches & Oases",
+    "source": "original",
+    "mapStyle": "desert",
+    "biomeColor": "#b07b4d",
+    "accentColor": "#f0b86e",
+    "diameterKm": 8.02,
+    "recommendedLevel": 21,
+    "mainTown": "Eldorstead",
+    "safeZones": [
+      "Eldorstead",
+      "Nori Watch"
+    ],
+    "landmarks": [
+      "Eldor Central Square",
+      "Amber Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 20 Labyrinth Tower",
+    "bossName": "Dune Sovereign VII",
+    "bossTitle": "Scourge of Red Rock",
+    "lore": "Wind-carved spires rise above sheltered palm oases where caravans rest along shaded canyon roads. Synthesized by the Cardinal Archive to fill unrecorded tier 20 of Aincrad."
+  },
+  {
+    "number": 21,
+    "name": "Sunlit Terraces",
+    "biome": "Stepped Limestone Vineyards & Windmills",
+    "source": "original",
+    "mapStyle": "meadow",
+    "biomeColor": "#7a9458",
+    "accentColor": "#e0c075",
+    "diameterKm": 7.92,
+    "recommendedLevel": 22,
+    "mainTown": "Jorastead",
+    "safeZones": [
+      "Jorastead",
+      "Solace Watch"
+    ],
+    "landmarks": [
+      "Jora Central Square",
+      "Sunlit Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 21 Labyrinth Tower",
+    "bossName": "Harvest Warden I",
+    "bossTitle": "Keeper of the Golden Slope",
+    "lore": "Curving stone walls hold warm terraced meadows interlaced with irrigation channels and whistling cypress trees. Synthesized by the Cardinal Archive to fill unrecorded tier 21 of Aincrad."
+  },
+  {
+    "number": 22,
+    "diameterKm": 7.83,
+    "recommendedLevel": 23,
+    "name": "Coral Forest & Lake Shore",
+    "biome": "Conifer Lakeshore & Log Cabins",
+    "source": "canon",
+    "mapStyle": "lake",
+    "biomeColor": "#3f735d",
+    "accentColor": "#73b3c9",
+    "mainTown": "Coral Village",
+    "safeZones": [
+      "Coral Village",
+      "Lakeside Pier",
+      "Pine Cabin Clearing"
+    ],
+    "landmarks": [
+      "Mirror Lake",
+      "Lone Log Cabin",
+      "Great Fishing Pier",
+      "Ancient Pine"
+    ],
+    "dungeonName": "Twenty-Second Floor Sunken Hollow",
+    "bossName": "Nushio the Abyssal Carp",
+    "bossTitle": "Leviathan of the Shallows",
+    "lore": "One of the most serene floors in Aincrad, prized by fishers, crafters, and couples seeking quiet timber lodges beside crystal alpine water."
+  },
+  {
+    "number": 23,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 7.73,
+    "recommendedLevel": 24,
+    "mainTown": "Tarnstead",
+    "safeZones": [
+      "Tarnstead",
+      "Eldor Watch"
+    ],
+    "landmarks": [
+      "Tarn Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 23 Labyrinth Tower",
+    "bossName": "Crag Goliath III",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 23 of Aincrad."
+  },
+  {
+    "number": 24,
+    "diameterKm": 7.64,
+    "recommendedLevel": 25,
+    "name": "Panareze River Flats",
+    "biome": "Pastoral Valley & Stone Bridges",
+    "source": "canon",
+    "mapStyle": "meadow",
+    "biomeColor": "#6d915e",
+    "accentColor": "#c4b878",
+    "mainTown": "Panareze",
+    "safeZones": [
+      "Panareze",
+      "Willow Ford"
+    ],
+    "landmarks": [
+      "Arched Stone Bridge",
+      "River Meadow",
+      "Herbalist Mill"
+    ],
+    "dungeonName": "Twenty-Fourth Floor Ruin",
+    "bossName": "Bracken the Stag Monarch",
+    "bossTitle": "Antlered Regent",
+    "lore": "Peaceful mid-lower meadows crossed by shallow braided streams where culinary herbs and rare restorative flowers flourish."
+  },
+  {
+    "number": 25,
+    "diameterKm": 7.54,
+    "recommendedLevel": 26,
+    "name": "Quarter-Tower Iron Wastes",
+    "biome": "Bleak Crags & Basalt Fortress",
+    "source": "canon",
+    "mapStyle": "volcanic",
+    "biomeColor": "#453f42",
+    "accentColor": "#d96c43",
+    "mainTown": "Quarter Spire",
+    "safeZones": [
+      "Quarter Spire",
+      "Shieldwall Camp"
+    ],
+    "landmarks": [
+      "Shattered Bastion",
+      "Quarter-Mark Obelisk",
+      "Ashen Causeway"
+    ],
+    "dungeonName": "Twenty-Fifth Floor Citadel",
+    "bossName": "Drakor the Dual-Headed Warden",
+    "bossTitle": "Scourge of the Quarter Mark",
+    "lore": "The infamous quarter-floor bottleneck whose multi-phase boss shattered early raid coordination and reshaped frontline guild doctrine."
+  },
+  {
+    "number": 26,
+    "name": "Hoarfrost Reach",
+    "biome": "Frosted Tundra & Ice Spires",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#688ea8",
+    "accentColor": "#cceeff",
+    "diameterKm": 7.45,
+    "recommendedLevel": 26,
+    "mainTown": "Kestrelstead",
+    "safeZones": [
+      "Kestrelstead",
+      "Tarn Watch"
+    ],
+    "landmarks": [
+      "Kestrel Central Square",
+      "Hoarfrost Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 26 Labyrinth Tower",
+    "bossName": "Frostbite Knight VI",
+    "bossTitle": "Champion of Rime",
+    "lore": "Crisp snowfields dotted with translucent blue ice pillars, reminiscent of the northern wastes of the Underworld. Synthesized by the Cardinal Archive to fill unrecorded tier 26 of Aincrad."
+  },
+  {
+    "number": 27,
+    "diameterKm": 7.35,
+    "recommendedLevel": 27,
+    "name": "Ronbaru Labyrinth Cliffs",
+    "biome": "Vertical Chalk Cliffs & Sky Bridges",
+    "source": "canon",
+    "mapStyle": "mountain",
+    "biomeColor": "#8d8f94",
+    "accentColor": "#a3d1e0",
+    "mainTown": "Ronbaru",
+    "safeZones": [
+      "Ronbaru",
+      "Cliffside Inn"
+    ],
+    "landmarks": [
+      "Seven-Tier Bridge",
+      "Echo Cavern",
+      "Falcon Spire"
+    ],
+    "dungeonName": "Twenty-Seventh Floor Cliffside Tower",
+    "bossName": "Aerie Queen Harpyia",
+    "bossTitle": "Tempest of White Stone",
+    "lore": "Sheer sunlit limestone bluffs linked by trembling suspension bridges. Home to the Moonlit Black Cats during their climb."
+  },
+  {
+    "number": 28,
+    "diameterKm": 7.26,
+    "recommendedLevel": 28,
+    "name": "Wolf Plains of Kelt",
+    "biome": "Silver Grasslands & Birch Groves",
+    "source": "canon",
+    "mapStyle": "meadow",
+    "biomeColor": "#6f8578",
+    "accentColor": "#cbd5e1",
+    "mainTown": "Kelt Village",
+    "safeZones": [
+      "Kelt Village",
+      "Birch Watch"
+    ],
+    "landmarks": [
+      "Silver Wolf Den",
+      "North Watchtower",
+      "Stony Creek"
+    ],
+    "dungeonName": "Twenty-Eighth Floor Fang Keep",
+    "bossName": "Fenrir the Pale Packmaster",
+    "bossTitle": "Fang of Winter Dusk",
+    "lore": "Vast pale steppe where agile dire wolves hunt in synchronized packs beneath fluttering silver-white birch canopies."
+  },
+  {
+    "number": 29,
+    "name": "Cinder Caldera",
+    "biome": "Basalt Columns & Warm Thermal Springs",
+    "source": "original",
+    "mapStyle": "volcanic",
+    "biomeColor": "#4f3f3c",
+    "accentColor": "#e37846",
+    "diameterKm": 7.17,
+    "recommendedLevel": 29,
+    "mainTown": "Brackenstead",
+    "safeZones": [
+      "Brackenstead",
+      "Kestrel Watch"
+    ],
+    "landmarks": [
+      "Bracken Central Square",
+      "Cinder Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 29 Labyrinth Tower",
+    "bossName": "Magma Drake II",
+    "bossTitle": "Hearth of the Spire",
+    "lore": "Hexagonal dark basalt steps descend toward steaming mineral pools and glowing subterranean fissures. Synthesized by the Cardinal Archive to fill unrecorded tier 29 of Aincrad."
+  },
+  {
+    "number": 30,
+    "name": "Amber Canyons",
+    "biome": "Layered Sandstone Arches & Oases",
+    "source": "original",
+    "mapStyle": "desert",
+    "biomeColor": "#b07b4d",
+    "accentColor": "#f0b86e",
+    "diameterKm": 7.08,
+    "recommendedLevel": 30,
+    "mainTown": "Galestead",
+    "safeZones": [
+      "Galestead",
+      "Pyre Watch"
+    ],
+    "landmarks": [
+      "Gale Central Square",
+      "Amber Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 30 Labyrinth Tower",
+    "bossName": "Dune Sovereign III",
+    "bossTitle": "Scourge of Red Rock",
+    "lore": "Wind-carved spires rise above sheltered palm oases where caravans rest along shaded canyon roads. Synthesized by the Cardinal Archive to fill unrecorded tier 30 of Aincrad."
+  },
+  {
+    "number": 31,
+    "name": "Sunlit Terraces",
+    "biome": "Stepped Limestone Vineyards & Windmills",
+    "source": "original",
+    "mapStyle": "meadow",
+    "biomeColor": "#7a9458",
+    "accentColor": "#e0c075",
+    "diameterKm": 6.98,
+    "recommendedLevel": 31,
+    "mainTown": "Lumenstead",
+    "safeZones": [
+      "Lumenstead",
+      "Umber Watch"
+    ],
+    "landmarks": [
+      "Lumen Central Square",
+      "Sunlit Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 31 Labyrinth Tower",
+    "bossName": "Harvest Warden IV",
+    "bossTitle": "Keeper of the Golden Slope",
+    "lore": "Curving stone walls hold warm terraced meadows interlaced with irrigation channels and whistling cypress trees. Synthesized by the Cardinal Archive to fill unrecorded tier 31 of Aincrad."
+  },
+  {
+    "number": 32,
+    "name": "Starspire Gardens",
+    "biome": "Alabaster Cloisters & Sky Bridges",
+    "source": "alicization",
+    "mapStyle": "sky",
+    "biomeColor": "#5c7c9e",
+    "accentColor": "#f2dba0",
+    "diameterKm": 6.89,
+    "recommendedLevel": 32,
+    "mainTown": "Quillstead",
+    "safeZones": [
+      "Quillstead",
+      "Bracken Watch"
+    ],
+    "landmarks": [
+      "Quill Central Square",
+      "Starspire Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 32 Labyrinth Tower",
+    "bossName": "Aether Paladin V",
+    "bossTitle": "Sentinel of the Upper Wind",
+    "lore": "A serene elevated courtyard inspired by the upper reaches of the Axiom Cathedral, ringed by bright cloud banks. Synthesized by the Cardinal Archive to fill unrecorded tier 32 of Aincrad."
+  },
+  {
+    "number": 33,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 6.8,
+    "recommendedLevel": 33,
+    "mainTown": "Valestead",
+    "safeZones": [
+      "Valestead",
+      "Gale Watch"
+    ],
+    "landmarks": [
+      "Vale Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 33 Labyrinth Tower",
+    "bossName": "Crag Goliath VI",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 33 of Aincrad."
+  },
+  {
+    "number": 34,
+    "name": "Glimmer Hollow",
+    "biome": "Silver Pine Forest & Crystal Brooks",
+    "source": "original",
+    "mapStyle": "forest",
+    "biomeColor": "#3a6657",
+    "accentColor": "#86d6bf",
+    "diameterKm": 6.71,
+    "recommendedLevel": 34,
+    "mainTown": "Caelumstead",
+    "safeZones": [
+      "Caelumstead",
+      "Lumen Watch"
+    ],
+    "landmarks": [
+      "Caelum Central Square",
+      "Glimmer Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 34 Labyrinth Tower",
+    "bossName": "Stag Sentinel VII",
+    "bossTitle": "Shadow of the Pines",
+    "lore": "Tall pale conifers filter sunlight into crisp emerald shafts over boulder-strewn hunting trails. Synthesized by the Cardinal Archive to fill unrecorded tier 34 of Aincrad."
+  },
+  {
+    "number": 35,
+    "diameterKm": 6.61,
+    "recommendedLevel": 35,
+    "name": "Mishe Forest of Wandering",
+    "biome": "Autumn Maple Labyrinth & Fog",
+    "source": "canon",
+    "mapStyle": "forest",
+    "biomeColor": "#9c4e38",
+    "accentColor": "#f2a65a",
+    "mainTown": "Mishe",
+    "safeZones": [
+      "Mishe",
+      "Maple Shelter"
+    ],
+    "landmarks": [
+      "Forest of Wandering",
+      "Hill of Memories",
+      "Red Leaf Shrine",
+      "Pneuma Flower Glade"
+    ],
+    "dungeonName": "Thirty-Fifth Floor Autumn Tower",
+    "bossName": "Kurogiri the Mirage Stalker",
+    "bossTitle": "Warden of Endless Leaves",
+    "lore": "Permanent crimson-and-amber autumn forest where drifting mist scrambles compass needles. Conceals the rare Pneuma Flower said to revive familiars."
+  },
+  {
+    "number": 36,
+    "name": "Hoarfrost Reach",
+    "biome": "Frosted Tundra & Ice Spires",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#688ea8",
+    "accentColor": "#cceeff",
+    "diameterKm": 6.52,
+    "recommendedLevel": 36,
+    "mainTown": "Mirestead",
+    "safeZones": [
+      "Mirestead",
+      "Vale Watch"
+    ],
+    "landmarks": [
+      "Mire Central Square",
+      "Hoarfrost Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 36 Labyrinth Tower",
+    "bossName": "Frostbite Knight II",
+    "bossTitle": "Champion of Rime",
+    "lore": "Crisp snowfields dotted with translucent blue ice pillars, reminiscent of the northern wastes of the Underworld. Synthesized by the Cardinal Archive to fill unrecorded tier 36 of Aincrad."
+  },
+  {
+    "number": 37,
+    "name": "Azure Archipelago",
+    "biome": "Shallow Turquoise Lagoons & Causeways",
+    "source": "original",
+    "mapStyle": "lake",
+    "biomeColor": "#3c7a94",
+    "accentColor": "#8cd3e8",
+    "diameterKm": 6.43,
+    "recommendedLevel": 37,
+    "mainTown": "Rimestead",
+    "safeZones": [
+      "Rimestead",
+      "Caelum Watch"
+    ],
+    "landmarks": [
+      "Rime Central Square",
+      "Azure Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 37 Labyrinth Tower",
+    "bossName": "Coral Behemoth III",
+    "bossTitle": "Terror of the Shallows",
+    "lore": "Interlocking sandbars and sunlit stone arches link island villages above clear sandy reefs. Synthesized by the Cardinal Archive to fill unrecorded tier 37 of Aincrad."
+  },
+  {
+    "number": 38,
+    "name": "Crimson Gorge",
+    "biome": "Autumn Ridge & Dark Basalt Bridges",
+    "source": "alicization",
+    "mapStyle": "dark_territory",
+    "biomeColor": "#593b42",
+    "accentColor": "#d9786c",
+    "diameterKm": 6.34,
+    "recommendedLevel": 38,
+    "mainTown": "Wrenstead",
+    "safeZones": [
+      "Wrenstead",
+      "Haven Watch"
+    ],
+    "landmarks": [
+      "Wren Central Square",
+      "Crimson Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 38 Labyrinth Tower",
+    "bossName": "Dark Knight IV",
+    "bossTitle": "Vanguard of the Rift",
+    "lore": "Dramatic cliffside bridges span deep twilight fissures echoing the rugged frontiers of the Dark Territory. Synthesized by the Cardinal Archive to fill unrecorded tier 38 of Aincrad."
+  },
+  {
+    "number": 39,
+    "diameterKm": 6.25,
+    "recommendedLevel": 39,
+    "name": "Frostfang Pass",
+    "biome": "Glacial Peaks & Pine Valleys",
+    "source": "canon",
+    "mapStyle": "ice",
+    "biomeColor": "#6c8ea8",
+    "accentColor": "#d0ebf7",
+    "mainTown": "Vellium",
+    "safeZones": [
+      "Vellium",
+      "Hot Spring Lodge"
+    ],
+    "landmarks": [
+      "Glacier Arch",
+      "Avalanche Gorge",
+      "Frozen Waterfall"
+    ],
+    "dungeonName": "Thirty-Ninth Floor Frost Citadel",
+    "bossName": "Skadi the Ice Sovereign",
+    "bossTitle": "Mistress of Zero Kelvin",
+    "lore": "Bitter alpine passes swept by crystalline snowstorms, warmed only by geothermal sulfur springs clustered near town walls."
+  },
+  {
+    "number": 40,
+    "name": "Amber Canyons",
+    "biome": "Layered Sandstone Arches & Oases",
+    "source": "original",
+    "mapStyle": "desert",
+    "biomeColor": "#b07b4d",
+    "accentColor": "#f0b86e",
+    "diameterKm": 6.16,
+    "recommendedLevel": 40,
+    "mainTown": "Isenstead",
+    "safeZones": [
+      "Isenstead",
+      "Rime Watch"
+    ],
+    "landmarks": [
+      "Isen Central Square",
+      "Amber Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 40 Labyrinth Tower",
+    "bossName": "Dune Sovereign VI",
+    "bossTitle": "Scourge of Red Rock",
+    "lore": "Wind-carved spires rise above sheltered palm oases where caravans rest along shaded canyon roads. Synthesized by the Cardinal Archive to fill unrecorded tier 40 of Aincrad."
+  },
+  {
+    "number": 41,
+    "name": "Sunlit Terraces",
+    "biome": "Stepped Limestone Vineyards & Windmills",
+    "source": "original",
+    "mapStyle": "meadow",
+    "biomeColor": "#7a9458",
+    "accentColor": "#e0c075",
+    "diameterKm": 6.07,
+    "recommendedLevel": 41,
+    "mainTown": "Noristead",
+    "safeZones": [
+      "Noristead",
+      "Wren Watch"
+    ],
+    "landmarks": [
+      "Nori Central Square",
+      "Sunlit Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 41 Labyrinth Tower",
+    "bossName": "Harvest Warden VII",
+    "bossTitle": "Keeper of the Golden Slope",
+    "lore": "Curving stone walls hold warm terraced meadows interlaced with irrigation channels and whistling cypress trees. Synthesized by the Cardinal Archive to fill unrecorded tier 41 of Aincrad."
+  },
+  {
+    "number": 42,
+    "diameterKm": 5.98,
+    "recommendedLevel": 42,
+    "name": "Norlangarth Glacial Basin",
+    "biome": "Polar Icefields & Crystal Caverns",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#5089ad",
+    "accentColor": "#9ce1f7",
+    "mainTown": "Northguard",
+    "safeZones": [
+      "Northguard",
+      "Crystal Igloo Camp"
+    ],
+    "landmarks": [
+      "Blue Rose Cavern",
+      "Eternal Ice Ridge",
+      "Dragon Bone Glacier"
+    ],
+    "dungeonName": "Frostheart Crystal Vault",
+    "bossName": "White Dragon of the North",
+    "bossTitle": "Sleeper Under Perpetual Frost",
+    "lore": "Inspired by the northern mountain range in Alicization where Eugeo and Kirito sought the Blue Rose Sword. Subterranean ice shelves radiate sapphire light."
+  },
+  {
+    "number": 43,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 5.89,
+    "recommendedLevel": 43,
+    "mainTown": "Yarrowstead",
+    "safeZones": [
+      "Yarrowstead",
+      "Isen Watch"
+    ],
+    "landmarks": [
+      "Yarrow Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 43 Labyrinth Tower",
+    "bossName": "Crag Goliath II",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 43 of Aincrad."
+  },
+  {
+    "number": 44,
+    "name": "Glimmer Hollow",
+    "biome": "Silver Pine Forest & Crystal Brooks",
+    "source": "original",
+    "mapStyle": "forest",
+    "biomeColor": "#3a6657",
+    "accentColor": "#86d6bf",
+    "diameterKm": 5.8,
+    "recommendedLevel": 44,
+    "mainTown": "Eldorstead",
+    "safeZones": [
+      "Eldorstead",
+      "Nori Watch"
+    ],
+    "landmarks": [
+      "Eldor Central Square",
+      "Glimmer Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 44 Labyrinth Tower",
+    "bossName": "Stag Sentinel III",
+    "bossTitle": "Shadow of the Pines",
+    "lore": "Tall pale conifers filter sunlight into crisp emerald shafts over boulder-strewn hunting trails. Synthesized by the Cardinal Archive to fill unrecorded tier 44 of Aincrad."
+  },
+  {
+    "number": 45,
+    "name": "Duskwood Labyrinth",
+    "biome": "Gnarled Slate Ruins & Lantern Paths",
+    "source": "original",
+    "mapStyle": "labyrinth",
+    "biomeColor": "#494e61",
+    "accentColor": "#c9a66b",
+    "diameterKm": 5.71,
+    "recommendedLevel": 45,
+    "mainTown": "Jorastead",
+    "safeZones": [
+      "Jorastead",
+      "Solace Watch"
+    ],
+    "landmarks": [
+      "Jora Central Square",
+      "Duskwood Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 45 Labyrinth Tower",
+    "bossName": "Gloomstalker IV",
+    "bossTitle": "Keeper of the Locked Vault",
+    "lore": "Interlocking ruined walls and sunken flagstones guide adventurers beneath drifting evening haze. Synthesized by the Cardinal Archive to fill unrecorded tier 45 of Aincrad."
+  },
+  {
+    "number": 46,
+    "name": "Hoarfrost Reach",
+    "biome": "Frosted Tundra & Ice Spires",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#688ea8",
+    "accentColor": "#cceeff",
+    "diameterKm": 5.62,
+    "recommendedLevel": 46,
+    "mainTown": "Oakhavenstead",
+    "safeZones": [
+      "Oakhavenstead",
+      "Yarrow Watch"
+    ],
+    "landmarks": [
+      "Oakhaven Central Square",
+      "Hoarfrost Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 46 Labyrinth Tower",
+    "bossName": "Frostbite Knight V",
+    "bossTitle": "Champion of Rime",
+    "lore": "Crisp snowfields dotted with translucent blue ice pillars, reminiscent of the northern wastes of the Underworld. Synthesized by the Cardinal Archive to fill unrecorded tier 46 of Aincrad."
+  },
+  {
+    "number": 47,
+    "diameterKm": 5.53,
+    "recommendedLevel": 47,
+    "name": "Floria Blossom Gardens",
+    "biome": "Botanical Terraces & Glass Conservatories",
+    "source": "canon",
+    "mapStyle": "sky",
+    "biomeColor": "#8d5b7a",
+    "accentColor": "#f5b7d0",
+    "mainTown": "Floria",
+    "safeZones": [
+      "Floria",
+      "Petal Square",
+      "Arbor Walk"
+    ],
+    "landmarks": [
+      "Hill of Memories",
+      "Grand Greenhouse",
+      "Rose Maze",
+      "Spring Fountain"
+    ],
+    "dungeonName": "Forty-Seventh Floor Conservatory",
+    "bossName": "Amaryllis the Thorn Matron",
+    "bossTitle": "Sovereign of Glass Blooms",
+    "lore": "A floor of perpetual spring filled with sculpted hedges, cascading cherry blossoms, and delicate crystalline conservatories."
+  },
+  {
+    "number": 48,
+    "diameterKm": 5.44,
+    "recommendedLevel": 48,
+    "name": "Lindas Clockwork Town",
+    "biome": "Stone Viaducts & Brass Towers",
+    "source": "canon",
+    "mapStyle": "citadel",
+    "biomeColor": "#756859",
+    "accentColor": "#d9a441",
+    "mainTown": "Lindas",
+    "safeZones": [
+      "Lindas",
+      "Bellfry Square",
+      "West Workshop"
+    ],
+    "landmarks": [
+      "Grand Gear Spire",
+      "Ironworks Row",
+      "Lisbeths Workshop District"
+    ],
+    "dungeonName": "Forty-Eighth Floor Bell Tower",
+    "bossName": "Chronos the Pendulum Knight",
+    "bossTitle": "Keeper of the Chime",
+    "lore": "Celebrated artisan hub packed with master blacksmith shops, ticking bell towers, and vaulted workshops running day and night."
+  },
+  {
+    "number": 49,
+    "diameterKm": 5.35,
+    "recommendedLevel": 49,
+    "name": "Myujen Marsh & Sunken Steps",
+    "biome": "Cypress Wetlands & Stone Causeways",
+    "source": "canon",
+    "mapStyle": "lake",
+    "biomeColor": "#3f594c",
+    "accentColor": "#8fb89d",
+    "mainTown": "Myujen",
+    "safeZones": [
+      "Myujen",
+      "Lantern Pier"
+    ],
+    "landmarks": [
+      "Sunken Library",
+      "Reed Ferry",
+      "Mossy Aqueduct"
+    ],
+    "dungeonName": "Forty-Ninth Floor Wetland Spire",
+    "bossName": "Hydra of the Black Reed",
+    "bossTitle": "Nine-Fanged Tide",
+    "lore": "Lush fog-draped cypress marsh navigated via elevated stone causeways lit by amber firefly braziers."
+  },
+  {
+    "number": 50,
+    "diameterKm": 5.26,
+    "recommendedLevel": 50,
+    "name": "Algade Bazaar & Halfway Citadel",
+    "biome": "Desert Oasis & Ochre Ramparts",
+    "source": "canon",
+    "mapStyle": "desert",
+    "biomeColor": "#b38956",
+    "accentColor": "#f2ca77",
+    "mainTown": "Algade",
+    "safeZones": [
+      "Algade",
+      "Agil Shop Quarter",
+      "Mirage Oasis"
+    ],
+    "landmarks": [
+      "Halfway Monument",
+      "Grand Bazaar",
+      "Sandstone Gate",
+      "Dusk Amphitheater"
+    ],
+    "dungeonName": "Fiftieth Floor Sunless Pyramid",
+    "bossName": "Amun the Gilded Pharaoh",
+    "bossTitle": "Guardian of the Halfway Mark",
+    "lore": "The iconic midpoint of Aincrad. Warm sandstone markets bustle beneath crimson silk awnings, hosting Agils famous merchant store."
+  },
+  {
+    "number": 51,
+    "name": "Sunlit Terraces",
+    "biome": "Stepped Limestone Vineyards & Windmills",
+    "source": "original",
+    "mapStyle": "meadow",
+    "biomeColor": "#7a9458",
+    "accentColor": "#e0c075",
+    "diameterKm": 5.17,
+    "recommendedLevel": 51,
+    "mainTown": "Pyrestead",
+    "safeZones": [
+      "Pyrestead",
+      "Aurel Watch"
+    ],
+    "landmarks": [
+      "Pyre Central Square",
+      "Sunlit Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 51 Labyrinth Tower",
+    "bossName": "Harvest Warden III",
+    "bossTitle": "Keeper of the Golden Slope",
+    "lore": "Curving stone walls hold warm terraced meadows interlaced with irrigation channels and whistling cypress trees. Synthesized by the Cardinal Archive to fill unrecorded tier 51 of Aincrad."
+  },
+  {
+    "number": 52,
+    "name": "Starspire Gardens",
+    "biome": "Alabaster Cloisters & Sky Bridges",
+    "source": "alicization",
+    "mapStyle": "sky",
+    "biomeColor": "#5c7c9e",
+    "accentColor": "#f2dba0",
+    "diameterKm": 5.08,
+    "recommendedLevel": 52,
+    "mainTown": "Umberstead",
+    "safeZones": [
+      "Umberstead",
+      "Farrow Watch"
+    ],
+    "landmarks": [
+      "Umber Central Square",
+      "Starspire Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 52 Labyrinth Tower",
+    "bossName": "Aether Paladin IV",
+    "bossTitle": "Sentinel of the Upper Wind",
+    "lore": "A serene elevated courtyard inspired by the upper reaches of the Axiom Cathedral, ringed by bright cloud banks. Synthesized by the Cardinal Archive to fill unrecorded tier 52 of Aincrad."
+  },
+  {
+    "number": 53,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 5,
+    "recommendedLevel": 53,
+    "mainTown": "Brackenstead",
+    "safeZones": [
+      "Brackenstead",
+      "Kestrel Watch"
+    ],
+    "landmarks": [
+      "Bracken Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 53 Labyrinth Tower",
+    "bossName": "Crag Goliath V",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 53 of Aincrad."
+  },
+  {
+    "number": 54,
+    "name": "Glimmer Hollow",
+    "biome": "Silver Pine Forest & Crystal Brooks",
+    "source": "original",
+    "mapStyle": "forest",
+    "biomeColor": "#3a6657",
+    "accentColor": "#86d6bf",
+    "diameterKm": 4.91,
+    "recommendedLevel": 54,
+    "mainTown": "Galestead",
+    "safeZones": [
+      "Galestead",
+      "Pyre Watch"
+    ],
+    "landmarks": [
+      "Gale Central Square",
+      "Glimmer Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 54 Labyrinth Tower",
+    "bossName": "Stag Sentinel VI",
+    "bossTitle": "Shadow of the Pines",
+    "lore": "Tall pale conifers filter sunlight into crisp emerald shafts over boulder-strewn hunting trails. Synthesized by the Cardinal Archive to fill unrecorded tier 54 of Aincrad."
+  },
+  {
+    "number": 55,
+    "diameterKm": 4.82,
+    "recommendedLevel": 55,
+    "name": "Granzam Iron Citadel",
+    "biome": "Snowy Steel Ramparts & Marble Halls",
+    "source": "canon",
+    "mapStyle": "citadel",
+    "biomeColor": "#667180",
+    "accentColor": "#d43f3f",
+    "mainTown": "Granzam",
+    "safeZones": [
+      "Granzam",
+      "KoB Headquarters",
+      "North Gate"
+    ],
+    "landmarks": [
+      "Grand Castle of Steel",
+      "Crimson Banner Hall",
+      "Training Courtyard"
+    ],
+    "dungeonName": "Fifty-Fifth Floor Iron Spire",
+    "bossName": "Gawain the Steel Golem",
+    "bossTitle": "Bastion Breaker",
+    "lore": "Seat of the Knights of the Blood Oath. High vaulted steel battlements rise cleanly above frosted cobblestone plazas."
+  },
+  {
+    "number": 56,
+    "diameterKm": 4.73,
+    "recommendedLevel": 56,
+    "name": "Pani Golden Plains",
+    "biome": "Sun-Baked Savanna & Ancient Ruins",
+    "source": "canon",
+    "mapStyle": "meadow",
+    "biomeColor": "#b09a58",
+    "accentColor": "#e8c16b",
+    "mainTown": "Pani",
+    "safeZones": [
+      "Pani",
+      "Field Pavilion"
+    ],
+    "landmarks": [
+      "Sunlit Grass Sea",
+      "Sunken Sundial",
+      "Baobab Ridge"
+    ],
+    "dungeonName": "Fifty-Sixth Floor Sun Keep",
+    "bossName": "GeoCrawler the Sand Behemoth",
+    "bossTitle": "Colossus of the Steppe",
+    "lore": "Immense plains of waist-high golden grass where the Field Boss GeoCrawler lurks—infamous for sparking frontline tactical debates."
+  },
+  {
+    "number": 57,
+    "diameterKm": 4.64,
+    "recommendedLevel": 57,
+    "name": "Marten Great Bazaar",
+    "biome": "Timber Frontier & River Trade Port",
+    "source": "canon",
+    "mapStyle": "lake",
+    "biomeColor": "#667a63",
+    "accentColor": "#d9a45f",
+    "mainTown": "Marten",
+    "safeZones": [
+      "Marten",
+      "Canal Quay"
+    ],
+    "landmarks": [
+      "Grand Exchange",
+      "Trade Wharf",
+      "Stone Bridge"
+    ],
+    "dungeonName": "Fifty-Seventh Floor Wharf Vault",
+    "bossName": "Leviathan Captain Vane",
+    "bossTitle": "Dread of the River",
+    "lore": "A bustling trade crossroads favored by solo players and info brokers trading dungeon coordinates and high-tier recipes."
+  },
+  {
+    "number": 58,
+    "name": "Crimson Gorge",
+    "biome": "Autumn Ridge & Dark Basalt Bridges",
+    "source": "alicization",
+    "mapStyle": "dark_territory",
+    "biomeColor": "#593b42",
+    "accentColor": "#d9786c",
+    "diameterKm": 4.55,
+    "recommendedLevel": 58,
+    "mainTown": "Caelumstead",
+    "safeZones": [
+      "Caelumstead",
+      "Lumen Watch"
+    ],
+    "landmarks": [
+      "Caelum Central Square",
+      "Crimson Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 58 Labyrinth Tower",
+    "bossName": "Dark Knight III",
+    "bossTitle": "Vanguard of the Rift",
+    "lore": "Dramatic cliffside bridges span deep twilight fissures echoing the rugged frontiers of the Dark Territory. Synthesized by the Cardinal Archive to fill unrecorded tier 58 of Aincrad."
+  },
+  {
+    "number": 59,
+    "diameterKm": 4.47,
+    "recommendedLevel": 59,
+    "name": "Danac Highland Terrace",
+    "biome": "Windy Slate Plateaus & Stone Abbeys",
+    "source": "canon",
+    "mapStyle": "mountain",
+    "biomeColor": "#5c6b6d",
+    "accentColor": "#a8c2c7",
+    "mainTown": "Danac",
+    "safeZones": [
+      "Danac",
+      "Bell Abbey"
+    ],
+    "landmarks": [
+      "Hanging Terrace",
+      "Windstone Arch",
+      "Slate Abbey"
+    ],
+    "dungeonName": "Fifty-Ninth Floor Gale Keep",
+    "bossName": "Stormwing the Roc",
+    "bossTitle": "Tempest Sovereign",
+    "lore": "Swept by brisk highland gales that carry distant abbey chimes across tiered stone farmland and cliffside footpaths."
+  },
+  {
+    "number": 60,
+    "diameterKm": 4.38,
+    "recommendedLevel": 60,
+    "name": "Cradle of the Sixtieth Spire",
+    "biome": "Sapphire Lakes & Floating Bridges",
+    "source": "canon",
+    "mapStyle": "sky",
+    "biomeColor": "#4c7ea3",
+    "accentColor": "#b3ddf7",
+    "mainTown": "Saphira",
+    "safeZones": [
+      "Saphira",
+      "Crystal Pier"
+    ],
+    "landmarks": [
+      "Azure Viaduct",
+      "Suspended Observatory",
+      "Twin Waterfalls"
+    ],
+    "dungeonName": "Sixtieth Floor Skyward Tower",
+    "bossName": "Zephyrus the Cloud Chimera",
+    "bossTitle": "Herald of High Winds",
+    "lore": "Waterfalls spill cleanly off the rim of the floor into open clouds below, shimmering with prism rainbows at noon."
+  },
+  {
+    "number": 61,
+    "diameterKm": 4.29,
+    "recommendedLevel": 61,
+    "name": "Selmburg Canal City",
+    "biome": "European Cobblestone & Rose Balconies",
+    "source": "canon",
+    "mapStyle": "citadel",
+    "biomeColor": "#7a7066",
+    "accentColor": "#e08b63",
+    "mainTown": "Selmburg",
+    "safeZones": [
+      "Selmburg",
+      "Square of Arches",
+      "Asuna Residence"
+    ],
+    "landmarks": [
+      "Grand Arch Plaza",
+      "Clocktower Bridge",
+      "Canal Café Row"
+    ],
+    "dungeonName": "Sixty-First Floor Old Keep",
+    "bossName": "Gargoyle Regent Malakor",
+    "bossTitle": "Stone Sentinel of Dusk",
+    "lore": "A picturesque city of warm limestone gables, wrought-iron bridges, and twilight lanterns where frontline officers kept private apartments."
+  },
+  {
+    "number": 62,
+    "name": "Starspire Gardens",
+    "biome": "Alabaster Cloisters & Sky Bridges",
+    "source": "alicization",
+    "mapStyle": "sky",
+    "biomeColor": "#5c7c9e",
+    "accentColor": "#f2dba0",
+    "diameterKm": 4.2,
+    "recommendedLevel": 62,
+    "mainTown": "Wrenstead",
+    "safeZones": [
+      "Wrenstead",
+      "Haven Watch"
+    ],
+    "landmarks": [
+      "Wren Central Square",
+      "Starspire Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 62 Labyrinth Tower",
+    "bossName": "Aether Paladin VII",
+    "bossTitle": "Sentinel of the Upper Wind",
+    "lore": "A serene elevated courtyard inspired by the upper reaches of the Axiom Cathedral, ringed by bright cloud banks. Synthesized by the Cardinal Archive to fill unrecorded tier 62 of Aincrad."
+  },
+  {
+    "number": 63,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 4.12,
+    "recommendedLevel": 63,
+    "mainTown": "Duskstead",
+    "safeZones": [
+      "Duskstead",
+      "Mire Watch"
+    ],
+    "landmarks": [
+      "Dusk Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 63 Labyrinth Tower",
+    "bossName": "Crag Goliath I",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 63 of Aincrad."
+  },
+  {
+    "number": 64,
+    "name": "Glimmer Hollow",
+    "biome": "Silver Pine Forest & Crystal Brooks",
+    "source": "original",
+    "mapStyle": "forest",
+    "biomeColor": "#3a6657",
+    "accentColor": "#86d6bf",
+    "diameterKm": 4.03,
+    "recommendedLevel": 64,
+    "mainTown": "Isenstead",
+    "safeZones": [
+      "Isenstead",
+      "Rime Watch"
+    ],
+    "landmarks": [
+      "Isen Central Square",
+      "Glimmer Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 64 Labyrinth Tower",
+    "bossName": "Stag Sentinel II",
+    "bossTitle": "Shadow of the Pines",
+    "lore": "Tall pale conifers filter sunlight into crisp emerald shafts over boulder-strewn hunting trails. Synthesized by the Cardinal Archive to fill unrecorded tier 64 of Aincrad."
+  },
+  {
+    "number": 65,
+    "name": "Duskwood Labyrinth",
+    "biome": "Gnarled Slate Ruins & Lantern Paths",
+    "source": "original",
+    "mapStyle": "labyrinth",
+    "biomeColor": "#494e61",
+    "accentColor": "#c9a66b",
+    "diameterKm": 3.94,
+    "recommendedLevel": 65,
+    "mainTown": "Noristead",
+    "safeZones": [
+      "Noristead",
+      "Wren Watch"
+    ],
+    "landmarks": [
+      "Nori Central Square",
+      "Duskwood Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 65 Labyrinth Tower",
+    "bossName": "Gloomstalker III",
+    "bossTitle": "Keeper of the Locked Vault",
+    "lore": "Interlocking ruined walls and sunken flagstones guide adventurers beneath drifting evening haze. Synthesized by the Cardinal Archive to fill unrecorded tier 65 of Aincrad."
+  },
+  {
+    "number": 66,
+    "name": "Hoarfrost Reach",
+    "biome": "Frosted Tundra & Ice Spires",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#688ea8",
+    "accentColor": "#cceeff",
+    "diameterKm": 3.85,
+    "recommendedLevel": 66,
+    "mainTown": "Solacestead",
+    "safeZones": [
+      "Solacestead",
+      "Dusk Watch"
+    ],
+    "landmarks": [
+      "Solace Central Square",
+      "Hoarfrost Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 66 Labyrinth Tower",
+    "bossName": "Frostbite Knight IV",
+    "bossTitle": "Champion of Rime",
+    "lore": "Crisp snowfields dotted with translucent blue ice pillars, reminiscent of the northern wastes of the Underworld. Synthesized by the Cardinal Archive to fill unrecorded tier 66 of Aincrad."
+  },
+  {
+    "number": 67,
+    "diameterKm": 3.77,
+    "recommendedLevel": 67,
+    "name": "Tromp Valley & Emerald Cliffs",
+    "biome": "Alpine Meadows & Birch Hollows",
+    "source": "canon",
+    "mapStyle": "meadow",
+    "biomeColor": "#58825a",
+    "accentColor": "#c2d989",
+    "mainTown": "Tromp",
+    "safeZones": [
+      "Tromp",
+      "Meadow Rest"
+    ],
+    "landmarks": [
+      "Twin Falls",
+      "Stone Quarry",
+      "Quiet Pavilion"
+    ],
+    "dungeonName": "Sixty-Seventh Floor Quarry",
+    "bossName": "Titanolith the Quartz Warden",
+    "bossTitle": "Pillar of Jade",
+    "lore": "Bright emerald vales framed by soaring pine crags. One of the last tranquil pastures before the harsh final quarter of the tower."
+  },
+  {
+    "number": 68,
+    "diameterKm": 3.68,
+    "recommendedLevel": 68,
+    "name": "Centoria Marble Expanse",
+    "biome": "Radial White City & Sunlit Plazas",
+    "source": "alicization",
+    "mapStyle": "cathedral",
+    "biomeColor": "#a3a8b0",
+    "accentColor": "#e6c56e",
+    "mainTown": "Centoria Reach",
+    "safeZones": [
+      "Centoria Reach",
+      "East Academy",
+      "North Fountain"
+    ],
+    "landmarks": [
+      "Central Cathedral Facade",
+      "Rose Garden Cloister",
+      "Four-District Avenue"
+    ],
+    "dungeonName": "Axiom Spire Annex",
+    "bossName": "Synthesis Sentinel Prime",
+    "bossTitle": "Keeper of the Golden Seal",
+    "lore": "An Alicization-inspired echo tier mirroring the gleaming concentric geometry of Central Centoria and the lower steps of the Central Cathedral."
+  },
+  {
+    "number": 69,
+    "name": "Cinder Caldera",
+    "biome": "Basalt Columns & Warm Thermal Springs",
+    "source": "original",
+    "mapStyle": "volcanic",
+    "biomeColor": "#4f3f3c",
+    "accentColor": "#e37846",
+    "diameterKm": 3.59,
+    "recommendedLevel": 69,
+    "mainTown": "Jorastead",
+    "safeZones": [
+      "Jorastead",
+      "Solace Watch"
+    ],
+    "landmarks": [
+      "Jora Central Square",
+      "Cinder Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 69 Labyrinth Tower",
+    "bossName": "Magma Drake VII",
+    "bossTitle": "Hearth of the Spire",
+    "lore": "Hexagonal dark basalt steps descend toward steaming mineral pools and glowing subterranean fissures. Synthesized by the Cardinal Archive to fill unrecorded tier 69 of Aincrad."
+  },
+  {
+    "number": 70,
+    "name": "Amber Canyons",
+    "biome": "Layered Sandstone Arches & Oases",
+    "source": "original",
+    "mapStyle": "desert",
+    "biomeColor": "#b07b4d",
+    "accentColor": "#f0b86e",
+    "diameterKm": 3.51,
+    "recommendedLevel": 70,
+    "mainTown": "Oakhavenstead",
+    "safeZones": [
+      "Oakhavenstead",
+      "Yarrow Watch"
+    ],
+    "landmarks": [
+      "Oakhaven Central Square",
+      "Amber Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 70 Labyrinth Tower",
+    "bossName": "Dune Sovereign I",
+    "bossTitle": "Scourge of Red Rock",
+    "lore": "Wind-carved spires rise above sheltered palm oases where caravans rest along shaded canyon roads. Synthesized by the Cardinal Archive to fill unrecorded tier 70 of Aincrad."
+  },
+  {
+    "number": 71,
+    "name": "Sunlit Terraces",
+    "biome": "Stepped Limestone Vineyards & Windmills",
+    "source": "original",
+    "mapStyle": "meadow",
+    "biomeColor": "#7a9458",
+    "accentColor": "#e0c075",
+    "diameterKm": 3.42,
+    "recommendedLevel": 71,
+    "mainTown": "Tarnstead",
+    "safeZones": [
+      "Tarnstead",
+      "Eldor Watch"
+    ],
+    "landmarks": [
+      "Tarn Central Square",
+      "Sunlit Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 71 Labyrinth Tower",
+    "bossName": "Harvest Warden II",
+    "bossTitle": "Keeper of the Golden Slope",
+    "lore": "Curving stone walls hold warm terraced meadows interlaced with irrigation channels and whistling cypress trees. Synthesized by the Cardinal Archive to fill unrecorded tier 71 of Aincrad."
+  },
+  {
+    "number": 72,
+    "name": "Starspire Gardens",
+    "biome": "Alabaster Cloisters & Sky Bridges",
+    "source": "alicization",
+    "mapStyle": "sky",
+    "biomeColor": "#5c7c9e",
+    "accentColor": "#f2dba0",
+    "diameterKm": 3.33,
+    "recommendedLevel": 72,
+    "mainTown": "Aurelstead",
+    "safeZones": [
+      "Aurelstead",
+      "Jora Watch"
+    ],
+    "landmarks": [
+      "Aurel Central Square",
+      "Starspire Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 72 Labyrinth Tower",
+    "bossName": "Aether Paladin III",
+    "bossTitle": "Sentinel of the Upper Wind",
+    "lore": "A serene elevated courtyard inspired by the upper reaches of the Axiom Cathedral, ringed by bright cloud banks. Synthesized by the Cardinal Archive to fill unrecorded tier 72 of Aincrad."
+  },
+  {
+    "number": 73,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 3.25,
+    "recommendedLevel": 73,
+    "mainTown": "Farrowstead",
+    "safeZones": [
+      "Farrowstead",
+      "Oakhaven Watch"
+    ],
+    "landmarks": [
+      "Farrow Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 73 Labyrinth Tower",
+    "bossName": "Crag Goliath IV",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 73 of Aincrad."
+  },
+  {
+    "number": 74,
+    "diameterKm": 3.16,
+    "recommendedLevel": 75,
+    "name": "Kamdet Frost-Canyon",
+    "biome": "Gray Ravines & Subterranean Labyrinths",
+    "source": "canon",
+    "mapStyle": "labyrinth",
+    "biomeColor": "#535e6b",
+    "accentColor": "#98c3e0",
+    "mainTown": "Kamdet",
+    "safeZones": [
+      "Kamdet",
+      "Stone Gate",
+      "Inn Row"
+    ],
+    "landmarks": [
+      "Ravine Bridge",
+      "Ragout Rabbit Forest",
+      "Double-Lock Boss Door"
+    ],
+    "dungeonName": "Seventy-Fourth Floor Labyrinth",
+    "bossName": "The Gleam Eyes",
+    "bossTitle": "Horned Demon of the Abyss",
+    "lore": "Cold limestone canyons hiding the legendary S-class Ragout Rabbit hunting woods and the ferocious blue-skinned demon boss room."
+  },
+  {
+    "number": 75,
+    "diameterKm": 3.08,
+    "recommendedLevel": 76,
+    "name": "Collinia Crimson Citadel",
+    "biome": "Slate Bastion & Bone-Carved Vaults",
+    "source": "canon",
+    "mapStyle": "dark_territory",
+    "biomeColor": "#3d3740",
+    "accentColor": "#c94c4c",
+    "mainTown": "Collinia",
+    "safeZones": [
+      "Collinia",
+      "Safe Chamber"
+    ],
+    "landmarks": [
+      "Crimson Corridor",
+      "Twin Gateways",
+      "Central Arena"
+    ],
+    "dungeonName": "Seventy-Fifth Floor Bone Sanctuary",
+    "bossName": "The Skull Reaper",
+    "bossTitle": "Reaper of the Seventy-Fifth",
+    "lore": "The final floor cleared before the death game ended early. Its colossal centipede boss wields twin scythes and claimed dozens of raid lives."
+  },
+  {
+    "number": 76,
+    "name": "Hoarfrost Reach",
+    "biome": "Frosted Tundra & Ice Spires",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#688ea8",
+    "accentColor": "#cceeff",
+    "diameterKm": 2.99,
+    "recommendedLevel": 77,
+    "mainTown": "Umberstead",
+    "safeZones": [
+      "Umberstead",
+      "Farrow Watch"
+    ],
+    "landmarks": [
+      "Umber Central Square",
+      "Hoarfrost Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 76 Labyrinth Tower",
+    "bossName": "Frostbite Knight VII",
+    "bossTitle": "Champion of Rime",
+    "lore": "Crisp snowfields dotted with translucent blue ice pillars, reminiscent of the northern wastes of the Underworld. Synthesized by the Cardinal Archive to fill unrecorded tier 76 of Aincrad."
+  },
+  {
+    "number": 77,
+    "name": "Azure Archipelago",
+    "biome": "Shallow Turquoise Lagoons & Causeways",
+    "source": "original",
+    "mapStyle": "lake",
+    "biomeColor": "#3c7a94",
+    "accentColor": "#8cd3e8",
+    "diameterKm": 2.9,
+    "recommendedLevel": 78,
+    "mainTown": "Brackenstead",
+    "safeZones": [
+      "Brackenstead",
+      "Kestrel Watch"
+    ],
+    "landmarks": [
+      "Bracken Central Square",
+      "Azure Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 77 Labyrinth Tower",
+    "bossName": "Coral Behemoth I",
+    "bossTitle": "Terror of the Shallows",
+    "lore": "Interlocking sandbars and sunlit stone arches link island villages above clear sandy reefs. Synthesized by the Cardinal Archive to fill unrecorded tier 77 of Aincrad."
+  },
+  {
+    "number": 78,
+    "name": "Crimson Gorge",
+    "biome": "Autumn Ridge & Dark Basalt Bridges",
+    "source": "alicization",
+    "mapStyle": "dark_territory",
+    "biomeColor": "#593b42",
+    "accentColor": "#d9786c",
+    "diameterKm": 2.82,
+    "recommendedLevel": 79,
+    "mainTown": "Galestead",
+    "safeZones": [
+      "Galestead",
+      "Pyre Watch"
+    ],
+    "landmarks": [
+      "Gale Central Square",
+      "Crimson Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 78 Labyrinth Tower",
+    "bossName": "Dark Knight II",
+    "bossTitle": "Vanguard of the Rift",
+    "lore": "Dramatic cliffside bridges span deep twilight fissures echoing the rugged frontiers of the Dark Territory. Synthesized by the Cardinal Archive to fill unrecorded tier 78 of Aincrad."
+  },
+  {
+    "number": 79,
+    "name": "Cinder Caldera",
+    "biome": "Basalt Columns & Warm Thermal Springs",
+    "source": "original",
+    "mapStyle": "volcanic",
+    "biomeColor": "#4f3f3c",
+    "accentColor": "#e37846",
+    "diameterKm": 2.73,
+    "recommendedLevel": 81,
+    "mainTown": "Lumenstead",
+    "safeZones": [
+      "Lumenstead",
+      "Umber Watch"
+    ],
+    "landmarks": [
+      "Lumen Central Square",
+      "Cinder Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 79 Labyrinth Tower",
+    "bossName": "Magma Drake III",
+    "bossTitle": "Hearth of the Spire",
+    "lore": "Hexagonal dark basalt steps descend toward steaming mineral pools and glowing subterranean fissures. Synthesized by the Cardinal Archive to fill unrecorded tier 79 of Aincrad."
+  },
+  {
+    "number": 80,
+    "diameterKm": 2.65,
+    "recommendedLevel": 82,
+    "name": "Obsidian Rift Valley",
+    "biome": "Volcanic Glass Canyons & Ember Vents",
+    "source": "alicization",
+    "mapStyle": "dark_territory",
+    "biomeColor": "#2e2930",
+    "accentColor": "#e86a38",
+    "mainTown": "Obsidia Outpost",
+    "safeZones": [
+      "Obsidia Outpost",
+      "Ashen Sanctuary"
+    ],
+    "landmarks": [
+      "Great Eastern Gate",
+      "Magma Conduit",
+      "Pugilist Canyon"
+    ],
+    "dungeonName": "Eightieth Floor Obsidian Maw",
+    "bossName": "Vecta the Ember Sovereign",
+    "bossTitle": "Lord of Dark Glass",
+    "lore": "Modeled after the jagged borderlands of the Dark Territory in Alicization—razor-edged obsidian ridges lit from below by slow veins of amber magma."
+  },
+  {
+    "number": 81,
+    "name": "Sunlit Terraces",
+    "biome": "Stepped Limestone Vineyards & Windmills",
+    "source": "original",
+    "mapStyle": "meadow",
+    "biomeColor": "#7a9458",
+    "accentColor": "#e0c075",
+    "diameterKm": 2.56,
+    "recommendedLevel": 83,
+    "mainTown": "Valestead",
+    "safeZones": [
+      "Valestead",
+      "Gale Watch"
+    ],
+    "landmarks": [
+      "Vale Central Square",
+      "Sunlit Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 81 Labyrinth Tower",
+    "bossName": "Harvest Warden V",
+    "bossTitle": "Keeper of the Golden Slope",
+    "lore": "Curving stone walls hold warm terraced meadows interlaced with irrigation channels and whistling cypress trees. Synthesized by the Cardinal Archive to fill unrecorded tier 81 of Aincrad."
+  },
+  {
+    "number": 82,
+    "name": "Starspire Gardens",
+    "biome": "Alabaster Cloisters & Sky Bridges",
+    "source": "alicization",
+    "mapStyle": "sky",
+    "biomeColor": "#5c7c9e",
+    "accentColor": "#f2dba0",
+    "diameterKm": 2.48,
+    "recommendedLevel": 84,
+    "mainTown": "Caelumstead",
+    "safeZones": [
+      "Caelumstead",
+      "Lumen Watch"
+    ],
+    "landmarks": [
+      "Caelum Central Square",
+      "Starspire Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 82 Labyrinth Tower",
+    "bossName": "Aether Paladin VI",
+    "bossTitle": "Sentinel of the Upper Wind",
+    "lore": "A serene elevated courtyard inspired by the upper reaches of the Axiom Cathedral, ringed by bright cloud banks. Synthesized by the Cardinal Archive to fill unrecorded tier 82 of Aincrad."
+  },
+  {
+    "number": 83,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 2.39,
+    "recommendedLevel": 86,
+    "mainTown": "Havenstead",
+    "safeZones": [
+      "Havenstead",
+      "Quill Watch"
+    ],
+    "landmarks": [
+      "Haven Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 83 Labyrinth Tower",
+    "bossName": "Crag Goliath VII",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 83 of Aincrad."
+  },
+  {
+    "number": 84,
+    "name": "Glimmer Hollow",
+    "biome": "Silver Pine Forest & Crystal Brooks",
+    "source": "original",
+    "mapStyle": "forest",
+    "biomeColor": "#3a6657",
+    "accentColor": "#86d6bf",
+    "diameterKm": 2.3,
+    "recommendedLevel": 87,
+    "mainTown": "Mirestead",
+    "safeZones": [
+      "Mirestead",
+      "Vale Watch"
+    ],
+    "landmarks": [
+      "Mire Central Square",
+      "Glimmer Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 84 Labyrinth Tower",
+    "bossName": "Stag Sentinel I",
+    "bossTitle": "Shadow of the Pines",
+    "lore": "Tall pale conifers filter sunlight into crisp emerald shafts over boulder-strewn hunting trails. Synthesized by the Cardinal Archive to fill unrecorded tier 84 of Aincrad."
+  },
+  {
+    "number": 85,
+    "name": "Duskwood Labyrinth",
+    "biome": "Gnarled Slate Ruins & Lantern Paths",
+    "source": "original",
+    "mapStyle": "labyrinth",
+    "biomeColor": "#494e61",
+    "accentColor": "#c9a66b",
+    "diameterKm": 2.22,
+    "recommendedLevel": 88,
+    "mainTown": "Rimestead",
+    "safeZones": [
+      "Rimestead",
+      "Caelum Watch"
+    ],
+    "landmarks": [
+      "Rime Central Square",
+      "Duskwood Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 85 Labyrinth Tower",
+    "bossName": "Gloomstalker II",
+    "bossTitle": "Keeper of the Locked Vault",
+    "lore": "Interlocking ruined walls and sunken flagstones guide adventurers beneath drifting evening haze. Synthesized by the Cardinal Archive to fill unrecorded tier 85 of Aincrad."
+  },
+  {
+    "number": 86,
+    "name": "Hoarfrost Reach",
+    "biome": "Frosted Tundra & Ice Spires",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#688ea8",
+    "accentColor": "#cceeff",
+    "diameterKm": 2.13,
+    "recommendedLevel": 89,
+    "mainTown": "Wrenstead",
+    "safeZones": [
+      "Wrenstead",
+      "Haven Watch"
+    ],
+    "landmarks": [
+      "Wren Central Square",
+      "Hoarfrost Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 86 Labyrinth Tower",
+    "bossName": "Frostbite Knight III",
+    "bossTitle": "Champion of Rime",
+    "lore": "Crisp snowfields dotted with translucent blue ice pillars, reminiscent of the northern wastes of the Underworld. Synthesized by the Cardinal Archive to fill unrecorded tier 86 of Aincrad."
+  },
+  {
+    "number": 87,
+    "name": "Azure Archipelago",
+    "biome": "Shallow Turquoise Lagoons & Causeways",
+    "source": "original",
+    "mapStyle": "lake",
+    "biomeColor": "#3c7a94",
+    "accentColor": "#8cd3e8",
+    "diameterKm": 2.05,
+    "recommendedLevel": 91,
+    "mainTown": "Duskstead",
+    "safeZones": [
+      "Duskstead",
+      "Mire Watch"
+    ],
+    "landmarks": [
+      "Dusk Central Square",
+      "Azure Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 87 Labyrinth Tower",
+    "bossName": "Coral Behemoth IV",
+    "bossTitle": "Terror of the Shallows",
+    "lore": "Interlocking sandbars and sunlit stone arches link island villages above clear sandy reefs. Synthesized by the Cardinal Archive to fill unrecorded tier 87 of Aincrad."
+  },
+  {
+    "number": 88,
+    "diameterKm": 1.96,
+    "recommendedLevel": 92,
+    "name": "Cloud-Sea Observatory",
+    "biome": "Floating Marble Isles & Sky Currents",
+    "source": "alicization",
+    "mapStyle": "sky",
+    "biomeColor": "#4c6d94",
+    "accentColor": "#f2e0b6",
+    "mainTown": "Aetheris",
+    "safeZones": [
+      "Aetheris",
+      "Star Dial"
+    ],
+    "landmarks": [
+      "Astral Astrolabe",
+      "Ninety-Ninth Bridge",
+      "Windward Spire"
+    ],
+    "dungeonName": "Celestial Pendulum Vault",
+    "bossName": "Chudelkin of the High Ring",
+    "bossTitle": "Architect of Cloudfire",
+    "lore": "A high-altitude echo tier bathed in golden stratosphere sun where wind currents bridge detached marble shrines floating free of the main disc."
+  },
+  {
+    "number": 89,
+    "name": "Cinder Caldera",
+    "biome": "Basalt Columns & Warm Thermal Springs",
+    "source": "original",
+    "mapStyle": "volcanic",
+    "biomeColor": "#4f3f3c",
+    "accentColor": "#e37846",
+    "diameterKm": 1.88,
+    "recommendedLevel": 93,
+    "mainTown": "Noristead",
+    "safeZones": [
+      "Noristead",
+      "Wren Watch"
+    ],
+    "landmarks": [
+      "Nori Central Square",
+      "Cinder Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 89 Labyrinth Tower",
+    "bossName": "Magma Drake VI",
+    "bossTitle": "Hearth of the Spire",
+    "lore": "Hexagonal dark basalt steps descend toward steaming mineral pools and glowing subterranean fissures. Synthesized by the Cardinal Archive to fill unrecorded tier 89 of Aincrad."
+  },
+  {
+    "number": 90,
+    "name": "Amber Canyons",
+    "biome": "Layered Sandstone Arches & Oases",
+    "source": "original",
+    "mapStyle": "desert",
+    "biomeColor": "#b07b4d",
+    "accentColor": "#f0b86e",
+    "diameterKm": 1.79,
+    "recommendedLevel": 94,
+    "mainTown": "Solacestead",
+    "safeZones": [
+      "Solacestead",
+      "Dusk Watch"
+    ],
+    "landmarks": [
+      "Solace Central Square",
+      "Amber Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 90 Labyrinth Tower",
+    "bossName": "Dune Sovereign VII",
+    "bossTitle": "Scourge of Red Rock",
+    "lore": "Wind-carved spires rise above sheltered palm oases where caravans rest along shaded canyon roads. Synthesized by the Cardinal Archive to fill unrecorded tier 90 of Aincrad."
+  },
+  {
+    "number": 91,
+    "name": "Sunlit Terraces",
+    "biome": "Stepped Limestone Vineyards & Windmills",
+    "source": "original",
+    "mapStyle": "meadow",
+    "biomeColor": "#7a9458",
+    "accentColor": "#e0c075",
+    "diameterKm": 1.71,
+    "recommendedLevel": 95,
+    "mainTown": "Yarrowstead",
+    "safeZones": [
+      "Yarrowstead",
+      "Isen Watch"
+    ],
+    "landmarks": [
+      "Yarrow Central Square",
+      "Sunlit Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 91 Labyrinth Tower",
+    "bossName": "Harvest Warden I",
+    "bossTitle": "Keeper of the Golden Slope",
+    "lore": "Curving stone walls hold warm terraced meadows interlaced with irrigation channels and whistling cypress trees. Synthesized by the Cardinal Archive to fill unrecorded tier 91 of Aincrad."
+  },
+  {
+    "number": 92,
+    "name": "Starspire Gardens",
+    "biome": "Alabaster Cloisters & Sky Bridges",
+    "source": "alicization",
+    "mapStyle": "sky",
+    "biomeColor": "#5c7c9e",
+    "accentColor": "#f2dba0",
+    "diameterKm": 1.63,
+    "recommendedLevel": 97,
+    "mainTown": "Eldorstead",
+    "safeZones": [
+      "Eldorstead",
+      "Nori Watch"
+    ],
+    "landmarks": [
+      "Eldor Central Square",
+      "Starspire Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 92 Labyrinth Tower",
+    "bossName": "Aether Paladin II",
+    "bossTitle": "Sentinel of the Upper Wind",
+    "lore": "A serene elevated courtyard inspired by the upper reaches of the Axiom Cathedral, ringed by bright cloud banks. Synthesized by the Cardinal Archive to fill unrecorded tier 92 of Aincrad."
+  },
+  {
+    "number": 93,
+    "name": "Ironclad Highlands",
+    "biome": "Granite Peaks & Ancient Watchtowers",
+    "source": "original",
+    "mapStyle": "mountain",
+    "biomeColor": "#666e7a",
+    "accentColor": "#cbd5e1",
+    "diameterKm": 1.54,
+    "recommendedLevel": 98,
+    "mainTown": "Jorastead",
+    "safeZones": [
+      "Jorastead",
+      "Solace Watch"
+    ],
+    "landmarks": [
+      "Jora Central Square",
+      "Ironclad Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 93 Labyrinth Tower",
+    "bossName": "Crag Goliath III",
+    "bossTitle": "Breaker of Stone",
+    "lore": "Steep granite switchbacks wind past abandoned watchtowers surveying vast valleys far below. Synthesized by the Cardinal Archive to fill unrecorded tier 93 of Aincrad."
+  },
+  {
+    "number": 94,
+    "name": "Glimmer Hollow",
+    "biome": "Silver Pine Forest & Crystal Brooks",
+    "source": "original",
+    "mapStyle": "forest",
+    "biomeColor": "#3a6657",
+    "accentColor": "#86d6bf",
+    "diameterKm": 1.46,
+    "recommendedLevel": 99,
+    "mainTown": "Oakhavenstead",
+    "safeZones": [
+      "Oakhavenstead",
+      "Yarrow Watch"
+    ],
+    "landmarks": [
+      "Oakhaven Central Square",
+      "Glimmer Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 94 Labyrinth Tower",
+    "bossName": "Stag Sentinel IV",
+    "bossTitle": "Shadow of the Pines",
+    "lore": "Tall pale conifers filter sunlight into crisp emerald shafts over boulder-strewn hunting trails. Synthesized by the Cardinal Archive to fill unrecorded tier 94 of Aincrad."
+  },
+  {
+    "number": 95,
+    "diameterKm": 1.37,
+    "recommendedLevel": 100,
+    "name": "Crown of Eternal Dusk",
+    "biome": "Twilight Basalt & Aurora Skies",
+    "source": "original",
+    "mapStyle": "dark_territory",
+    "biomeColor": "#363b52",
+    "accentColor": "#d9b56c",
+    "mainTown": "Vespera",
+    "safeZones": [
+      "Vespera",
+      "Last Lantern Inn"
+    ],
+    "landmarks": [
+      "Aurora Bridge",
+      "Hall of Fallen Swords",
+      "Mirror Precipice"
+    ],
+    "dungeonName": "Ninety-Fifth Floor Astral Vault",
+    "bossName": "Solstice the Twin Arbiter",
+    "bossTitle": "Guardian of Day and Night",
+    "lore": "Deep twilight sweeps perpetually across violet-slate terraces crowned by silent banners commemorating every cleared floor beneath."
+  },
+  {
+    "number": 96,
+    "name": "Hoarfrost Reach",
+    "biome": "Frosted Tundra & Ice Spires",
+    "source": "alicization",
+    "mapStyle": "ice",
+    "biomeColor": "#688ea8",
+    "accentColor": "#cceeff",
+    "diameterKm": 1.29,
+    "recommendedLevel": 100,
+    "mainTown": "Aurelstead",
+    "safeZones": [
+      "Aurelstead",
+      "Jora Watch"
+    ],
+    "landmarks": [
+      "Aurel Central Square",
+      "Hoarfrost Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 96 Labyrinth Tower",
+    "bossName": "Frostbite Knight VI",
+    "bossTitle": "Champion of Rime",
+    "lore": "Crisp snowfields dotted with translucent blue ice pillars, reminiscent of the northern wastes of the Underworld. Synthesized by the Cardinal Archive to fill unrecorded tier 96 of Aincrad."
+  },
+  {
+    "number": 97,
+    "name": "Azure Archipelago",
+    "biome": "Shallow Turquoise Lagoons & Causeways",
+    "source": "original",
+    "mapStyle": "lake",
+    "biomeColor": "#3c7a94",
+    "accentColor": "#8cd3e8",
+    "diameterKm": 1.2,
+    "recommendedLevel": 100,
+    "mainTown": "Farrowstead",
+    "safeZones": [
+      "Farrowstead",
+      "Oakhaven Watch"
+    ],
+    "landmarks": [
+      "Farrow Central Square",
+      "Azure Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 97 Labyrinth Tower",
+    "bossName": "Coral Behemoth VII",
+    "bossTitle": "Terror of the Shallows",
+    "lore": "Interlocking sandbars and sunlit stone arches link island villages above clear sandy reefs. Synthesized by the Cardinal Archive to fill unrecorded tier 97 of Aincrad."
+  },
+  {
+    "number": 98,
+    "name": "Crimson Gorge",
+    "biome": "Autumn Ridge & Dark Basalt Bridges",
+    "source": "alicization",
+    "mapStyle": "dark_territory",
+    "biomeColor": "#593b42",
+    "accentColor": "#d9786c",
+    "diameterKm": 1.12,
+    "recommendedLevel": 100,
+    "mainTown": "Kestrelstead",
+    "safeZones": [
+      "Kestrelstead",
+      "Tarn Watch"
+    ],
+    "landmarks": [
+      "Kestrel Central Square",
+      "Crimson Ridge",
+      "Teleport Gate Plaza",
+      "Labyrinth Approach"
+    ],
+    "dungeonName": "Floor 98 Labyrinth Tower",
+    "bossName": "Dark Knight I",
+    "bossTitle": "Vanguard of the Rift",
+    "lore": "Dramatic cliffside bridges span deep twilight fissures echoing the rugged frontiers of the Dark Territory. Synthesized by the Cardinal Archive to fill unrecorded tier 98 of Aincrad."
+  },
+  {
+    "number": 99,
+    "diameterKm": 1.03,
+    "recommendedLevel": 100,
+    "name": "Skyward Cathedral Approach",
+    "biome": "Gilded White Marble & Starlit Colonnade",
+    "source": "alicization",
+    "mapStyle": "cathedral",
+    "biomeColor": "#c2c8d1",
+    "accentColor": "#f0c869",
+    "mainTown": "Elysium Gate",
+    "safeZones": [
+      "Elysium Gate",
+      "Sanctuary Vestibule"
+    ],
+    "landmarks": [
+      "Hundred-Step Stair",
+      "Sword Pedestal",
+      "Floating Choir Ring"
+    ],
+    "dungeonName": "Vestibule of the Ruby Palace",
+    "bossName": "Eugeo-Echo Paladin",
+    "bossTitle": "Knight of Blue Crystal",
+    "lore": "The gleaming alabaster threshold immediately below the Ruby Palace, echoing the ninety-ninth floor of the Central Cathedral."
+  },
+  {
+    "number": 100,
+    "diameterKm": 0.95,
+    "recommendedLevel": 100,
+    "name": "The Ruby Palace",
+    "biome": "Crimson Imperial Spire & Cloud Summit",
+    "source": "canon",
+    "mapStyle": "cathedral",
+    "biomeColor": "#7a252e",
+    "accentColor": "#f0c45d",
+    "mainTown": "Apex Sanctuary",
+    "safeZones": [
+      "Apex Sanctuary"
+    ],
+    "landmarks": [
+      "Crimson Throne Room",
+      "Glass Dome of Dawn",
+      "Aincrad Core Pillar"
+    ],
+    "dungeonName": "One Hundredth Floor Final Chamber",
+    "bossName": "An Incarnation of the Radius",
+    "bossTitle": "Heathcliff, Architect of Aincrad",
+    "lore": "The crowning jewel at the tip of the floating castle. Beneath a towering crimson dome lies the final arena awaiting the clearing group."
+  }
+]
