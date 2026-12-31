@@ -1,0 +1,725 @@
+# Live Cardinal Arsenal Export (Synced with Aincrad Cardinal Forge)
+
+# === Skills ===
+SAO_StarburstStream:
+  # Starburst Stream (Dual Blades · 16 hits · 18s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 18
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=1.22;v=0.9} @self
+    - effect:particles{p=dust;color=#38bdf8;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 0.40;repeat=15;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_TheEclipse:
+  # The Eclipse (Dual Blades · 27 hits · 28s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 28
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=1.44;v=0.9} @self
+    - effect:particles{p=dust;color=#38bdf8;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 0.34;repeat=26;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_VorpalStrike:
+  # Vorpal Strike (One-Handed Sword · 1 hit · 8s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 8
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=0.92;v=0.9} @self
+    - effect:particles{p=dust;color=#f59e0b;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 3.10;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_HorizontalSquare:
+  # Horizontal Square (One-Handed Sword · 4 hits · 7s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 7
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=0.98;v=0.9} @self
+    - effect:particles{p=dust;color=#f59e0b;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 0.65;repeat=3;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_MothersRosario:
+  # Mother’s Rosario (Rapier · 11 hits · 16s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 16
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=1.12;v=0.9} @self
+    - effect:particles{p=dust;color=#f59e0b;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 0.50;repeat=10;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_SonicLeap:
+  # Sonic Leap (One-Handed Sword · 1 hit · 6s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 6
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=0.92;v=0.9} @self
+    - effect:particles{p=dust;color=#f59e0b;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 2.20;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_EnhanceNightSky:
+  # Enhance Armament: Night Sky (Armament Control · 6 hits · 22s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 22
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=1.02;v=0.9} @self
+    - effect:particles{p=dust;color=#7cc6ff;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 0.83;repeat=5;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_ReleaseBlueRose:
+  # Release Recollection: Blue Rose (Armament Control · 12 hits · 32s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 32
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=1.14;v=0.9} @self
+    - effect:particles{p=dust;color=#7cc6ff;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 0.62;repeat=11;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_OliveBlossomTempest:
+  # Olive Blossom Tempest (Armament Control · 18 hits · 30s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 30
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=1.26;v=0.9} @self
+    - effect:particles{p=dust;color=#7cc6ff;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 0.39;repeat=17;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_SacredLuminous:
+  # Sacred Art: Luminous Element (Sacred Art · 1 hit · 12s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 12
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=0.92;v=0.9} @self
+    - effect:particles{p=dust;color=#7cc6ff;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 1.80;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_SacredThermalLance:
+  # Sacred Art: Thermal Lance (Sacred Art · 3 hits · 10s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 10
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=0.96;v=0.9} @self
+    - effect:particles{p=dust;color=#7cc6ff;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 1.13;repeat=2;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_TimeSplitThrust:
+  # Time-Split Thrust (Extra Skill · 5 hits · 20s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 20
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=1.00;v=0.9} @self
+    - effect:particles{p=dust;color=#7cc6ff;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 0.96;repeat=4;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_SwitchCombo:
+  # Switch! Combo (Extra Skill · 2 hits · 9s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 9
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=0.94;v=0.9} @self
+    - effect:particles{p=dust;color=#f59e0b;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 1.20;repeat=1;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+SAO_TsumujiGuruma:
+  # Tsumuji Guruma (Katana · 3 hits · 11s CD)
+  # SubPar A.2 grammar: <caster.damage> scaling, repeat attribute, lowercase sound key
+  Cooldown: 11
+  Skills:
+    - sound{s=entity.player.attack.sweep;p=0.96;v=0.9} @self
+    - effect:particles{p=dust;color=#f59e0b;amount=18;speed=0.1;hS=0.9;vS=0.5} @Forward{f=3}
+    - damage{a=<caster.damage> * 1.20;repeat=2;repeatInterval=2;preventImmunity=true} @EntitiesInRadius{r=4.5;ignore=players}
+
+# === Weapons ===
+SAO_Elucidator:
+  Id: NETHERITE_SWORD
+  Type: ITEM
+  Display: '&6Elucidator'
+  Group: 'Aincrad_Legendary'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 16 ADD
+      ATTACK_SPEED: 0.28 MULTIPLY_BASE
+  Lore:
+    - '&7One-Handed Sword'
+    - ''
+    - '&c❁ +16 Attack Damage'
+    - '&e⚔ ×28% Attack Speed'
+    - '&7Priority: &e44 &8· &7Durability: &f1350'
+    - ''
+    - '&9USE >> &6Vorpal Strike'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oPitch-black demonic blade dropped by The Gleam Eyes on F'
+  Skills:
+    - skill{s=SAO_VorpalStrike} @self ~onUse
+
+SAO_DarkRepulser:
+  Id: DIAMOND_SWORD
+  Type: ITEM
+  Display: '&6Dark Repulser'
+  Group: 'Aincrad_Legendary'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 15 ADD
+      ATTACK_SPEED: 0.36 MULTIPLY_BASE
+  Lore:
+    - '&7One-Handed Sword'
+    - ''
+    - '&c❁ +15 Attack Damage'
+    - '&e⚔ ×36% Attack Speed'
+    - '&7Priority: &e44 &8· &7Durability: &f1200'
+    - ''
+    - '&9USE >> &6Starburst Stream'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oAquamarine blade forged by Lisbeth from Crystallite Ingo'
+  Skills:
+    - skill{s=SAO_StarburstStream} @self ~onUse
+
+SAO_LambentLight:
+  Id: IRON_SWORD
+  Type: ITEM
+  Display: '&6Lambent Light'
+  Group: 'Aincrad_Legendary'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 14 ADD
+      ATTACK_SPEED: 0.48 MULTIPLY_BASE
+  Lore:
+    - '&7Rapier'
+    - ''
+    - '&c❁ +14 Attack Damage'
+    - '&e⚔ ×48% Attack Speed'
+    - '&7Priority: &e43 &8· &7Durability: &f1180'
+    - ''
+    - '&9USE >> &6Mother’s Rosario'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oSilvery masterwork rapier wielded by the Vice Commander '
+  Skills:
+    - skill{s=SAO_MothersRosario} @self ~onUse
+
+SAO_AnnealBlade:
+  Id: IRON_SWORD
+  Type: ITEM
+  Display: '&aAnneal Blade'
+  Group: 'Aincrad_Uncommon'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 4 ADD
+      ATTACK_SPEED: 0.08 MULTIPLY_BASE
+  Lore:
+    - '&7One-Handed Sword'
+    - ''
+    - '&c❁ +4 Attack Damage'
+    - '&e⚔ ×8% Attack Speed'
+    - '&7Priority: &e12 &8· &7Durability: &f600'
+    - ''
+    - '&9USE >> &aHorizontal Square'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oReliable quest reward sword from Floor 1’s Secret Medici'
+  Skills:
+    - skill{s=SAO_HorizontalSquare} @self ~onUse
+
+SAO_NightSkySword:
+  Id: NETHERITE_SWORD
+  Type: ITEM
+  Display: '&bNight Sky Sword'
+  Group: 'Aincrad_DivineObject'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 18 ADD
+      ATTACK_SPEED: 0.42 MULTIPLY_BASE
+  Lore:
+    - '&7One-Handed Sword'
+    - ''
+    - '&c❁ +18 Attack Damage'
+    - '&e⚔ ×42% Attack Speed'
+    - '&7Priority: &e52 &8· &7Durability: &f2000'
+    - ''
+    - '&9USE >> &bEnhance Armament: Night Sky'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oCarved from the topmost bough of the Gigas Cedar. Absorb'
+  Skills:
+    - skill{s=SAO_EnhanceArmamentNightSky} @self ~onUse
+
+SAO_BlueRoseSword:
+  Id: DIAMOND_SWORD
+  Type: ITEM
+  Display: '&bBlue Rose Sword'
+  Group: 'Aincrad_DivineObject'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 18 ADD
+      ATTACK_SPEED: 0.34 MULTIPLY_BASE
+  Lore:
+    - '&7One-Handed Sword'
+    - ''
+    - '&c❁ +18 Attack Damage'
+    - '&e⚔ ×34% Attack Speed'
+    - '&7Priority: &e50 &8· &7Durability: &f1950'
+    - ''
+    - '&9USE >> &bRelease Recollection: Blue Rose'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oForged from eternal northern mountain ice housing a soli'
+  Skills:
+    - skill{s=SAO_ReleaseRecollectionBlueRose} @self ~onUse
+
+SAO_FragrantOliveSword:
+  Id: GOLDEN_SWORD
+  Type: ITEM
+  Display: '&bFragrant Olive Sword'
+  Group: 'Aincrad_DivineObject'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 18 ADD
+      ATTACK_SPEED: 0.38 MULTIPLY_BASE
+  Lore:
+    - '&7One-Handed Sword'
+    - ''
+    - '&c❁ +18 Attack Damage'
+    - '&e⚔ ×38% Attack Speed'
+    - '&7Priority: &e51 &8· &7Durability: &f1900'
+    - ''
+    - '&9USE >> &bOlive Blossom Tempest'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oRadiant golden blade whose metal decomposes into razor-s'
+  Skills:
+    - skill{s=SAO_OliveBlossomTempest} @self ~onUse
+
+SAO_TimePiercingSword:
+  Id: IRON_SWORD
+  Type: ITEM
+  Display: '&bTime Piercing Sword'
+  Group: 'Aincrad_DivineObject'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 17 ADD
+      ATTACK_SPEED: 0.54 MULTIPLY_BASE
+  Lore:
+    - '&7Rapier / Clock Blade'
+    - ''
+    - '&c❁ +17 Attack Damage'
+    - '&e⚔ ×54% Attack Speed'
+    - '&7Priority: &e49 &8· &7Durability: &f1800'
+    - ''
+    - '&9USE >> &bTime-Split Thrust'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oClock-hand blade bearing engraved Roman numerals. Adapte'
+  Skills:
+    - skill{s=SAO_TimeSplitThrust} @self ~onUse
+
+SAO_Liberator:
+  Id: IRON_SWORD
+  Type: ITEM
+  Display: '&6Liberator'
+  Group: 'Aincrad_Legendary'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 15 ADD
+      ATTACK_SPEED: 0.18 MULTIPLY_BASE
+  Lore:
+    - '&7Sword & Tower Shield'
+    - ''
+    - '&c❁ +15 Attack Damage'
+    - '&e⚔ ×18% Attack Speed'
+    - '&7Priority: &e46 &8· &7Durability: &f1850'
+    - ''
+    - '&9USE >> &6Switch! Combo'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oIconic crimson-trimmed crossblade paired with a kite shi'
+  Skills:
+    - skill{s=SAO_SwitchCombo} @self ~onUse
+
+SAO_ScarletLotus:
+  Id: NETHERITE_SWORD
+  Type: ITEM
+  Display: '&5Scarlet Lotus'
+  Group: 'Aincrad_Epic'
+  Attributes:
+    MainHand:
+      ATTACK_DAMAGE: 13 ADD
+      ATTACK_SPEED: 0.41 MULTIPLY_BASE
+  Lore:
+    - '&7Katana'
+    - ''
+    - '&c❁ +13 Attack Damage'
+    - '&e⚔ ×41% Attack Speed'
+    - '&7Priority: &e39 &8· &7Durability: &f1050'
+    - ''
+    - '&9USE >> &5Tsumuji Guruma'
+    - '&7  └ [ ATTACK ]'
+    - ''
+    - '&8&oFolded eastern blade tempered in volcanic springs on Flo'
+  Skills:
+    - skill{s=SAO_TsumujiGuruma} @self ~onUse
+
+# === Consumables ===
+SAO_HealingCrystal:
+  Id: AMETHYST_SHARD
+  Type: ITEM
+  Display: '&bHealing Crystal'
+  MaxStackSize: 16
+  Lore:
+    - '&7Crystal · Common'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7Instantly restores 45% HP (blocked in Anti-Crystal Zones)'
+    - '&7Value: &e650 Col'
+  Skills:
+    - skill{s=SAO_Use_HealingCrystal} @self ~onUse
+
+SAO_TeleportCrystal:
+  Id: AMETHYST_SHARD
+  Type: ITEM
+  Display: '&bTeleport Crystal'
+  MaxStackSize: 4
+  Lore:
+    - '&7Crystal · Rare'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7Warps player to any unlocked floor town gate'
+    - '&7Value: &e4,200 Col'
+  Skills:
+    - skill{s=SAO_Use_TeleportCrystal} @self ~onUse
+
+SAO_AntidoteCrystal:
+  Id: AMETHYST_SHARD
+  Type: ITEM
+  Display: '&bAntidote Crystal'
+  MaxStackSize: 12
+  Lore:
+    - '&7Crystal · Uncommon'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7Purges Poison, Paralysis, and Bleed'
+    - '&7Value: &e480 Col'
+  Skills:
+    - skill{s=SAO_Use_AntidoteCrystal} @self ~onUse
+
+SAO_RagoutRabbitStew:
+  Id: COOKED_RABBIT
+  Type: ITEM
+  Display: '&bRagout Rabbit Stew'
+  MaxStackSize: 1
+  Lore:
+    - '&7Food · Legendary'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7+18% Crit, +15% HP Regen for 45 min'
+    - '&7Value: &e25,000 Col'
+  Skills:
+    - skill{s=SAO_Use_RagoutRabbitStew} @self ~onUse
+
+SAO_CrystalliteIngot:
+  Id: NETHERITE_INGOT
+  Type: ITEM
+  Display: '&bCrystallite Ingot'
+  MaxStackSize: 8
+  Lore:
+    - '&7Material · Legendary'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7Required reagent for Dark Repulser & Tier-50+ forging'
+    - '&7Value: &e48,000 Col'
+  Skills:
+    - skill{s=SAO_Use_CrystalliteIngot} @self ~onUse
+
+SAO_RevivalStone:
+  Id: HONEY_BOTTLE
+  Type: ITEM
+  Display: '&bDivine Stone of Returning Soul'
+  MaxStackSize: 1
+  Lore:
+    - '&7Relic · Divine Object'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7Prevents death within 10s of fatal blow (single use)'
+    - '&7Value: &e0 Col'
+  Skills:
+    - skill{s=SAO_Use_RevivalStone} @self ~onUse
+
+SAO_SacredDewVial:
+  Id: HONEY_BOTTLE
+  Type: ITEM
+  Display: '&bSacred Dew Vial'
+  MaxStackSize: 6
+  Lore:
+    - '&7Potion · Epic'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7Restores 70% stamina & boosts Sacred Art cooldown recovery 20%'
+    - '&7Value: &e8,400 Col'
+  Skills:
+    - skill{s=SAO_Use_SacredDewVial} @self ~onUse
+
+SAO_StaciaBread:
+  Id: COOKED_RABBIT
+  Type: ITEM
+  Display: '&bHoneyed Stacia Loaf'
+  MaxStackSize: 8
+  Lore:
+    - '&7Food · Uncommon'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7+120 Max HP & gentle regeneration for 30 min'
+    - '&7Value: &e320 Col'
+  Skills:
+    - skill{s=SAO_Use_StaciaBread} @self ~onUse
+
+SAO_GlacialWardPrism:
+  Id: AMETHYST_SHARD
+  Type: ITEM
+  Display: '&bGlacial Ward Prism'
+  MaxStackSize: 4
+  Lore:
+    - '&7Crystal · Rare'
+    - ''
+    - '&9USE >> &bActivate'
+    - '&7  └ [ UTILITY ]'
+    - ''
+    - '&7Absorbs next 500 frost/magic damage for party within 8m'
+    - '&7Value: &e6,100 Col'
+  Skills:
+    - skill{s=SAO_Use_GlacialWardPrism} @self ~onUse
+
+# === Mobs & Floor Bosses ===
+SAO_Boss_Illfang:
+  Type: WITHER_SKELETON
+  Display: "&c[F1] Illfang the Kobold Lord"
+  Health: 34000
+  Damage: 12
+  Level: 10
+  BossBar:
+    Enabled: true
+    Title: "&6Illfang the Kobold Lord"
+    Color: RED
+    Style: SEGMENTED_10
+  Drops:
+    - "Coat of Midnight (LA Bonus)"
+    - "Ruin Kobold Axe"
+  Options:
+    PreventOtherDrops: true
+    KnockbackResistance: 0.85
+
+SAO_Boss_Asterios:
+  Type: WITHER_SKELETON
+  Display: "&c[F2] Asterios the Taurus King"
+  Health: 58000
+  Damage: 18
+  Level: 16
+  BossBar:
+    Enabled: true
+    Title: "&6Asterios the Taurus King"
+    Color: RED
+    Style: SEGMENTED_10
+  Drops:
+    - "Champion Vest"
+    - "Minotaur Hammer Core"
+  Options:
+    PreventOtherDrops: true
+    KnockbackResistance: 0.85
+
+SAO_Boss_GleamEyes:
+  Type: WITHER_SKELETON
+  Display: "&c[F74] The Gleam Eyes"
+  Health: 620000
+  Damage: 94
+  Level: 82
+  BossBar:
+    Enabled: true
+    Title: "&6The Gleam Eyes"
+    Color: RED
+    Style: SEGMENTED_10
+  Drops:
+    - "Elucidator (LA Chance)"
+    - "Demon Horn Relic"
+  Options:
+    PreventOtherDrops: true
+    KnockbackResistance: 0.85
+
+SAO_Boss_SkullReaper:
+  Type: WITHER_SKELETON
+  Display: "&c[F75] The Skull Reaper"
+  Health: 940000
+  Damage: 101
+  Level: 88
+  BossBar:
+    Enabled: true
+    Title: "&6The Skull Reaper"
+    Color: RED
+    Style: SEGMENTED_10
+  Drops:
+    - "Bone Sovereign Trophy"
+    - "Collinia Seal"
+  Options:
+    PreventOtherDrops: true
+    KnockbackResistance: 0.85
+
+SAO_Boss_Radius:
+  Type: WITHER_SKELETON
+  Display: "&c[F100] An Incarnation of the Radius"
+  Health: 1500000
+  Damage: 115
+  Level: 100
+  BossBar:
+    Enabled: true
+    Title: "&6An Incarnation of the Radius"
+    Color: RED
+    Style: SEGMENTED_10
+  Drops:
+    - "Liberator Crest"
+    - "Cardinal Core Fragment"
+  Options:
+    PreventOtherDrops: true
+    KnockbackResistance: 0.85
+
+SAO_Boss_SynthesisSentinel:
+  Type: IRON_GOLEM
+  Display: "&c[F68] Synthesis Sentinel Prime"
+  Health: 510000
+  Damage: 85
+  Level: 74
+  BossBar:
+    Enabled: true
+    Title: "&6Synthesis Sentinel Prime"
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Drops:
+    - "Sacred Dew Vial"
+    - "Gilded Cathedral Signet"
+  Options:
+    PreventOtherDrops: true
+    KnockbackResistance: 0.35
+
+SAO_Boss_VectaEmber:
+  Type: WITHER_SKELETON
+  Display: "&c[F80] Vecta the Ember Sovereign"
+  Health: 1080000
+  Damage: 103
+  Level: 90
+  BossBar:
+    Enabled: true
+    Title: "&6Vecta the Ember Sovereign"
+    Color: RED
+    Style: SEGMENTED_10
+  Drops:
+    - "Obsidian Shard"
+    - "Ember Fang Greaves"
+  Options:
+    PreventOtherDrops: true
+    KnockbackResistance: 0.85
+
+SAO_Mob_RagoutRabbit:
+  Type: RABBIT
+  Display: "&c[F74] Ragout Rabbit"
+  Health: 650
+  Damage: 29
+  Level: 25
+  BossBar:
+    Enabled: false
+    Title: "&6Ragout Rabbit"
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Drops:
+    - "Ragout Rabbit Meat (S-Class)"
+  Options:
+    PreventOtherDrops: true
+    KnockbackResistance: 0.35
+
+# === Proxy Dungeons ===
+# === First Floor Labyrinth Tower (Floor 1 · aincrad-inst-01) ===
+Dungeon:
+  DisplayName: "&6First Floor Labyrinth Tower"
+  World: "aincrad_f01_labyrinth"
+  ProxyNode: "aincrad-inst-01"
+  MaxPlayers: 48
+  AntiCrystalZone: false
+  Variables:
+    FloorNumber: 1
+    UnlockNextFloorOnClear: true
+  Functions:
+    - type: mythicskill
+      skill: SAO_SpawnFloorGate
+      trigger: onStart
+    - type: mythicskill
+      skill: SAO_BroadcastFloorCleared
+      trigger: onBossDeath
+  Spawners:
+    boss_room:
+      Mob: SAO_Boss_Illfang
+      RequirePlayersInRoom: 1
+      ResetOnWipe: true
+
+# === Floor 74 Gleam Eyes Chamber (Floor 74 · aincrad-inst-74) ===
+Dungeon:
+  DisplayName: "&cFloor 74 — The Gleam Eyes"
+  World: "aincrad_f74_boss"
+  ProxyNode: "aincrad-inst-74"
+  MaxPlayers: 24
+  AntiCrystalZone: true
+  DenyItems:
+    - SAO_TeleportCrystal
+    - SAO_HealingCrystal
+  Hooks:
+    MythicMobs:
+      BossId: SAO_Boss_GleamEyes
+      LastAttackReward: SAO_Elucidator
+    Crucible:
+      AllowDualBladesSkill: true
+    ProxyBridge:
+      RedisChannel: "cardinal:floor_events"
+      SyncDrops: true
+
+# === Axiom Spire Annex (Floor 68 · aincrad-echo-01) ===
+Dungeon:
+  DisplayName: "&bAxiom Spire Annex"
+  World: "echo_f68_cathedral"
+  ProxyNode: "aincrad-echo-01"
+  MaxPlayers: 8
+  AntiCrystalZone: false
+  CrucibleIntegration:
+    EnableArmamentControl: true
+    AllowedRelics:
+      - SAO_NightSkySword
+      - SAO_BlueRoseSword
+      - SAO_FragrantOliveSword
+  BossEncounter:
+    Mob: SAO_Boss_SynthesisSentinel
+    PhaseTwoThreshold: 0.40
+    PhaseTwoSkill: SAO_ReleaseBlueRose
+
+# === The Ruby Palace Final Raid (Floor 100 · aincrad-apex-100) ===
+Dungeon:
+  DisplayName: "&4Floor 100 — The Ruby Palace"
+  World: "aincrad_f100_ruby_palace"
+  ProxyNode: "aincrad-apex-100"
+  MaxPlayers: 50
+  AntiCrystalZone: true
+  BossEncounter:
+    Mob: SAO_Boss_Radius
+    ImmortalObjectTimerSec: 180
+    ClearEvent: "CARDINAL_AINCRAD_CONQUERED"
+  Persistence:
+    SaveLeaderboard: true
+    StoreReplayMetadata: true

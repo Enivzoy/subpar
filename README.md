@@ -1,3 +1,9 @@
+## SubPar 0.4.0 for Claude
+
+Download the [Claude plugin](packages/subpar-v0.4.0.plugin) or run `claude --plugin-dir ./plugin` from this branch. The [plugin guide](plugin/README.md) covers focused lookups, updated MythicCraft references and the optional [Kotlin connector](plugin/skills/subpar/integration/paper/README.md) for CardinalBridge and Neuron. See [builds and measurements](DEVELOPMENT.md) for independent verification.
+
+The original reference manual follows below.
+
 <div align="center">
 
 # SubPar · MythicCraft 游戏玩法工程手册

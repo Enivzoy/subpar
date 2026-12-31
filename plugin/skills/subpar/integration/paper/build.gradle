@@ -1,0 +1,31 @@
+plugins {
+    id 'java'
+    id 'org.jetbrains.kotlin.jvm' version '2.4.20'
+}
+group = 'dev.subpar'
+version = '0.4.0'
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+def bridge = file(providers.gradleProperty('bridgeJar').getOrElse('libs/cardinal-bridge-26.4.jar'))
+if (!bridge.isFile()) throw new GradleException('Set -PbridgeJar to the absolute path of the built CardinalBridge 26.4 jar')
+java { toolchain.languageVersion = JavaLanguageVersion.of(25) }
+kotlin { jvmToolchain(25) }
+dependencies {
+    compileOnly files(bridge)
+    compileOnly 'io.papermc.paper:paper-api:26.4.build.71-alpha'
+    compileOnly 'com.google.code.gson:gson:2.14.0'
+    testImplementation 'com.google.code.gson:gson:2.14.0'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.12.2'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.12.2'
+}
+test { useJUnitPlatform() }
+// Force Gradle to quote the worker classpath for Windows profile names containing apostrophes.
+if (File.separator == '\\' && (gradle.gradleUserHomeDir.path + projectDir.path).contains("'")) {
+    layout.buildDirectory.set(layout.projectDirectory.dir('build/windows output'))
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

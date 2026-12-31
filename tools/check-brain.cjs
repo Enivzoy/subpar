@@ -1,0 +1,23 @@
+// Usage: node tools/check-brain.cjs <Brain path> <Kotlin stage JSON> <output frame file>
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const [brain, stage, output] = process.argv.slice(2);
+const {stageStream} = require(path.resolve(brain,'Cardinal/stage.js'));
+const stream = stageStream();
+const definition = JSON.parse(fs.readFileSync(stage,'utf8'));
+const result = stream.sync(definition);
+assert.equal(result.channel, 'projectcardinal:stage');
+const bytes = Buffer.from(result.frame,'base64');
+assert.ok(bytes.length <= 30000);
+const snapshot = JSON.parse(bytes);
+assert.equal(snapshot.open, snapshot.panels[0].id);
+const request = {revision:snapshot.revision, action:snapshot.panels[0].rows[1].action};
+assert.ok(Buffer.byteLength(JSON.stringify(request)) <= 256);
+assert.equal(stream.action({...request, action:'unknown'},100),null);
+assert.deepEqual(stream.action(request,100),{kind:'button',action:request.action});
+assert.equal(stream.action(request,101),null);
+stream.sync({world:definition.world});
+assert.equal(stream.action(request,500),null);
+fs.writeFileSync(output,bytes);
+console.log('PASS Kotlin prompt -> Brain stage -> approved action, unknown, throttled and stale checks');
